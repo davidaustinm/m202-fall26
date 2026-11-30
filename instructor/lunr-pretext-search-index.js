@@ -1952,6 +1952,96 @@ var ptx_lunr_docs = [
   "number": "3",
   "title": "",
   "body": "  Let's now work with .     Find the Taylor series for by computing its derivatives.    We have . This leads us to .      Now evaluate the series at to get a series representation of .    Replacing by leads us to .      What does your calculator\/Desmos give you for an approximate value of ?     .      Let's form a series of approximations by adding together successively more terms in the series for this value.       Approximation with terms                            What do you notice about the behavior of the series approximations compared to the value of that Desmos gives you?         Approximation with terms                            The partial sums alternately overshoot and undershoot , converging toward it.    "
+},
+{
+  "id": "activities-46",
+  "level": "1",
+  "url": "activities-46.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Taylor series",
+  "body": " Taylor series    Let's start with the geometric series .     Find the Taylor series for by making the substitution . Be sure to write an expression for the general term.    Substituting gives .      Use this to find the Taylor series, including an expression for the general term, for .    Integrating term by term shows us that       Write the series for . How many terms would you need to estimate this with an error less than 0.001?     This is an alternating series, so the error is less than the first term omitted. We need for that term, so . We need the terms with , which is 500 terms. The first omitted term is then .      Write the series for . How many terms would you need to estimate this with an error less than 0.001? Go ahead and evaluate your sum and verify that its error, the amount that it differs from is less than 0.001.     The terms are approximately , , , , and . Since the series alternates, using the first four terms gives an error less than . The estimate is Since , the error is about , which is less than .       We previously found the Taylor series .  Use the Taylor series for to estimate with an error less than 0.0001. Explain how you know the error satisfies this condition.     . The terms are , , , and . The series alternates, so using the first three terms gives an error less than . Our estimate is In fact, .      We will use the same idea to evaluate the integral .  Start with the series representation of to obtain the series representation of , then multiply by and integrate. Find the general term, determine how many terms you would need to estimate the integral with an error less than , then form the estimate.    Since , we have The terms are approximately , , , and . The series alternates, so the first three terms give an error less than . The estimate is       Remember that .     Using the definition of the factorial, explain why and why .    Since , we have . In the same way, so .      We have seen the Taylor series Differentiate the Taylor series of and explain why .    Differentiating term by term, the general term becomes , which is the Taylor series for again.     "
+},
+{
+  "id": "activities-46-2",
+  "level": "2",
+  "url": "activities-46.html#activities-46-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Let's start with the geometric series .     Find the Taylor series for by making the substitution . Be sure to write an expression for the general term.    Substituting gives .      Use this to find the Taylor series, including an expression for the general term, for .    Integrating term by term shows us that       Write the series for . How many terms would you need to estimate this with an error less than 0.001?     This is an alternating series, so the error is less than the first term omitted. We need for that term, so . We need the terms with , which is 500 terms. The first omitted term is then .      Write the series for . How many terms would you need to estimate this with an error less than 0.001? Go ahead and evaluate your sum and verify that its error, the amount that it differs from is less than 0.001.     The terms are approximately , , , , and . Since the series alternates, using the first four terms gives an error less than . The estimate is Since , the error is about , which is less than .    "
+},
+{
+  "id": "activities-46-3",
+  "level": "2",
+  "url": "activities-46.html#activities-46-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  We previously found the Taylor series .  Use the Taylor series for to estimate with an error less than 0.0001. Explain how you know the error satisfies this condition.     . The terms are , , , and . The series alternates, so using the first three terms gives an error less than . Our estimate is In fact, .   "
+},
+{
+  "id": "activities-46-4",
+  "level": "2",
+  "url": "activities-46.html#activities-46-4",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  We will use the same idea to evaluate the integral .  Start with the series representation of to obtain the series representation of , then multiply by and integrate. Find the general term, determine how many terms you would need to estimate the integral with an error less than , then form the estimate.    Since , we have The terms are approximately , , , and . The series alternates, so the first three terms give an error less than . The estimate is    "
+},
+{
+  "id": "activities-46-5",
+  "level": "2",
+  "url": "activities-46.html#activities-46-5",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Remember that .     Using the definition of the factorial, explain why and why .    Since , we have . In the same way, so .      We have seen the Taylor series Differentiate the Taylor series of and explain why .    Differentiating term by term, the general term becomes , which is the Taylor series for again.    "
+},
+{
+  "id": "activities-47",
+  "level": "1",
+  "url": "activities-47.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Applications of Taylor series",
+  "body": " Applications of Taylor series    Let's start by finding the Taylor series for .     Remember the geometric series:   Now find the Taylor series for by substituting . (We have done this before.)           What do you find if you differentiate ? Use this fact to find the Taylor series for .    We have . Differentiating the series term by term and multiplying by gives        Here is one way that Taylor series are used in the sciences: If you consider an object of mass     An object of mass that is a distance above the surface of the earth experiences the gravitational force where is the radius of the earth.  Use the series you found above for to write as a series in terms of .  The constant term should make sense. Why?    Substituting , The constant term is the familiar force of gravity at the earth's surface, where .      Now approximate by the first two terms in the series. How high above the earth's surface do you need to go before the second term changes the approximation by more than 10%, assuming that kilometers.     . The second term changes the approximation by more than 10% when , or . With km, this is km, or about 200 miles.       An electric dipole consists of a charge at and a charge at . The electric field at the point is given by where is a positive constant.  Use the series we found for to find the first two nonzero terms expressing in terms of .     .      We can use Taylor series to evaluate limits that may be difficult otherwise.     Write out the first few terms of the Taylor series for and use it to write a series for .    Substituting into the series for ,       Use this series to evaluate the limit     Every term after the first goes to zero, so       "
+},
+{
+  "id": "activities-47-2",
+  "level": "2",
+  "url": "activities-47.html#activities-47-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Let's start by finding the Taylor series for .     Remember the geometric series:   Now find the Taylor series for by substituting . (We have done this before.)           What do you find if you differentiate ? Use this fact to find the Taylor series for .    We have . Differentiating the series term by term and multiplying by gives     "
+},
+{
+  "id": "activities-47-3",
+  "level": "2",
+  "url": "activities-47.html#activities-47-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Here is one way that Taylor series are used in the sciences: If you consider an object of mass     An object of mass that is a distance above the surface of the earth experiences the gravitational force where is the radius of the earth.  Use the series you found above for to write as a series in terms of .  The constant term should make sense. Why?    Substituting , The constant term is the familiar force of gravity at the earth's surface, where .      Now approximate by the first two terms in the series. How high above the earth's surface do you need to go before the second term changes the approximation by more than 10%, assuming that kilometers.     . The second term changes the approximation by more than 10% when , or . With km, this is km, or about 200 miles.    "
+},
+{
+  "id": "activities-47-4",
+  "level": "2",
+  "url": "activities-47.html#activities-47-4",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  An electric dipole consists of a charge at and a charge at . The electric field at the point is given by where is a positive constant.  Use the series we found for to find the first two nonzero terms expressing in terms of .     .   "
+},
+{
+  "id": "activities-47-5",
+  "level": "2",
+  "url": "activities-47.html#activities-47-5",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  We can use Taylor series to evaluate limits that may be difficult otherwise.     Write out the first few terms of the Taylor series for and use it to write a series for .    Substituting into the series for ,       Use this series to evaluate the limit     Every term after the first goes to zero, so     "
 }
 ]
 

@@ -1843,7 +1843,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Series as Functions",
-  "body": " Series as Functions   We can use the fact that the geometric series gives us when to find series representations of other functions.     We will first find a series for .     Let's begin by rewriting the geometric series in terms of the variable , rather than ; that is, set to write the series for .      Now let to obtain a series for . Write the first four nonzero terms and try to write the general term.       We can integrate and differentiate series easily because they consist of only powers of .     Now that we have a series for , let's rewrite this in terms of the variable , as we did before.      Explain why .      By integrating the series you found for , find a series representation of .      Let to obtain a series for .      Approximate the value of using the first five terms in your series. How does your approximation compare to the actual value?       Next we'll find a series representation of .     Let's start again with the series for . Write this series and substitute to produce a series for . Write the first four nonzero terms and try to write the general term.      Remember that and use this to create a series for .      Remember that and use this to write a series for .      What approximation to do you find with the first five terms? How does this compare to the actual value?      Using , write a series that gives .      What approximation to do you find with the first five terms? How does this compare to the actual value?     "
+  "body": " Series as Functions   We can use the fact that the geometric series gives us when to find series representations of other functions.     We will first find a series for .     Let's begin by rewriting the geometric series in terms of the variable , rather than ; that is, set to write the series for .           Now let to obtain a series for . Write the first four nonzero terms and try to write the general term.    Substituting :        We can integrate and differentiate series easily because they consist of only powers of .     Now that we have a series for , let's rewrite this in terms of the variable , as we did before.     .      Explain why .    If we antidifferentiate .      By integrating the series you found for , find a series representation of .    Integrating term by term: .      Let to obtain a series for .           Approximate the value of using the first five terms in your series. How does your approximation compare to the actual value?    Five terms: . The actual value is , so the error is about .       Next we'll find a series representation of .     Let's start again with the series for . Write this series and substitute to produce a series for . Write the first four nonzero terms and try to write the general term.    Substituting : .      Remember that and use this to create a series for .    Integrating term by term: .      Remember that and use this to write a series for .           What approximation to do you find with the first five terms? How does this compare to the actual value?    Five terms: . The actual value is . The error is about , which shows that this series converges very slowly.      Using , write a series that gives .           What approximation to do you find with the first five terms? How does this compare to the actual value?    Five terms: . The actual value is , so the error is less than , which is very accurate.     "
 },
 {
   "id": "activities-43-3",
@@ -1852,7 +1852,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  We will first find a series for .     Let's begin by rewriting the geometric series in terms of the variable , rather than ; that is, set to write the series for .      Now let to obtain a series for . Write the first four nonzero terms and try to write the general term.    "
+  "body": "  We will first find a series for .     Let's begin by rewriting the geometric series in terms of the variable , rather than ; that is, set to write the series for .           Now let to obtain a series for . Write the first four nonzero terms and try to write the general term.    Substituting :     "
 },
 {
   "id": "activities-43-4",
@@ -1861,7 +1861,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  We can integrate and differentiate series easily because they consist of only powers of .     Now that we have a series for , let's rewrite this in terms of the variable , as we did before.      Explain why .      By integrating the series you found for , find a series representation of .      Let to obtain a series for .      Approximate the value of using the first five terms in your series. How does your approximation compare to the actual value?    "
+  "body": "  We can integrate and differentiate series easily because they consist of only powers of .     Now that we have a series for , let's rewrite this in terms of the variable , as we did before.     .      Explain why .    If we antidifferentiate .      By integrating the series you found for , find a series representation of .    Integrating term by term: .      Let to obtain a series for .           Approximate the value of using the first five terms in your series. How does your approximation compare to the actual value?    Five terms: . The actual value is , so the error is about .    "
 },
 {
   "id": "activities-43-5",
@@ -1870,7 +1870,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
-  "body": "  Next we'll find a series representation of .     Let's start again with the series for . Write this series and substitute to produce a series for . Write the first four nonzero terms and try to write the general term.      Remember that and use this to create a series for .      Remember that and use this to write a series for .      What approximation to do you find with the first five terms? How does this compare to the actual value?      Using , write a series that gives .      What approximation to do you find with the first five terms? How does this compare to the actual value?    "
+  "body": "  Next we'll find a series representation of .     Let's start again with the series for . Write this series and substitute to produce a series for . Write the first four nonzero terms and try to write the general term.    Substituting : .      Remember that and use this to create a series for .    Integrating term by term: .      Remember that and use this to write a series for .           What approximation to do you find with the first five terms? How does this compare to the actual value?    Five terms: . The actual value is . The error is about , which shows that this series converges very slowly.      Using , write a series that gives .           What approximation to do you find with the first five terms? How does this compare to the actual value?    Five terms: . The actual value is , so the error is less than , which is very accurate.    "
 },
 {
   "id": "activities-44",
@@ -1879,7 +1879,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Taylor Series",
-  "body": " Taylor Series    Suppose you have this information about a function: Form a Taylor polynomial for and use it to estimate .      Let .     Find the first five terms of the Taylor series for .      Use the first five terms to approximate (what value of should you use?) and compare your approximation to the exact value.       Let .     Find the first five terms of the Taylor series for .      How can you use this to find the Taylor series for ?      You may remember that Use the first five terms of your Taylor series to estimate .       Suppose that . Find the Taylor series for . What do you notice?    "
+  "body": " Taylor Series    Suppose you have this information about a function: Form a Taylor polynomial for and use it to estimate .    The Taylor polynomial is Evaluating at gives       Let .     Find the first five terms of the Taylor series for .    Computing derivatives at , we see that This means that . Therefore       Use the first five terms to approximate (what value of should you use?) and compare your approximation to the exact value.    Use so that The exact value is so the error is less than .       Let .     Find the first five terms of the Taylor series for .    Computing derivatives at gives . Therefore       How can you use this to find the Taylor series for ?    Substitute so that       You may remember that Use the first five terms of your Taylor series to estimate .    Integrating term by term, we see that At , we have . The actual value is , so the error is less than .       Suppose that . Find the Taylor series for . What do you notice?    Since , , , and for , the Taylor series is The Taylor series of a polynomial is just the polynomial itself.    "
 },
 {
   "id": "activities-44-2",
@@ -1888,7 +1888,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  Suppose you have this information about a function: Form a Taylor polynomial for and use it to estimate .   "
+  "body": "  Suppose you have this information about a function: Form a Taylor polynomial for and use it to estimate .    The Taylor polynomial is Evaluating at gives    "
 },
 {
   "id": "activities-44-3",
@@ -1897,7 +1897,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  Let .     Find the first five terms of the Taylor series for .      Use the first five terms to approximate (what value of should you use?) and compare your approximation to the exact value.    "
+  "body": "  Let .     Find the first five terms of the Taylor series for .    Computing derivatives at , we see that This means that . Therefore       Use the first five terms to approximate (what value of should you use?) and compare your approximation to the exact value.    Use so that The exact value is so the error is less than .    "
 },
 {
   "id": "activities-44-4",
@@ -1906,7 +1906,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
-  "body": "  Let .     Find the first five terms of the Taylor series for .      How can you use this to find the Taylor series for ?      You may remember that Use the first five terms of your Taylor series to estimate .    "
+  "body": "  Let .     Find the first five terms of the Taylor series for .    Computing derivatives at gives . Therefore       How can you use this to find the Taylor series for ?    Substitute so that       You may remember that Use the first five terms of your Taylor series to estimate .    Integrating term by term, we see that At , we have . The actual value is , so the error is less than .    "
 },
 {
   "id": "activities-44-5",
@@ -1915,7 +1915,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "",
-  "body": "  Suppose that . Find the Taylor series for . What do you notice?   "
+  "body": "  Suppose that . Find the Taylor series for . What do you notice?    Since , , , and for , the Taylor series is The Taylor series of a polynomial is just the polynomial itself.   "
 },
 {
   "id": "activities-45",

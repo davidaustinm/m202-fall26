@@ -2042,6 +2042,33 @@ var ptx_lunr_docs = [
   "number": "4",
   "title": "",
   "body": "  We can use Taylor series to evaluate limits that may be difficult otherwise.     Write out the first few terms of the Taylor series for and use it to write a series for .    Substituting into the series for ,       Use this series to evaluate the limit     Every term after the first goes to zero, so     "
+},
+{
+  "id": "activities-48",
+  "level": "1",
+  "url": "activities-48.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Review",
+  "body": " Review    Shown below on the left is the graph of a function .          y=g(t)                 We will define a new function by      What is the value of ? Explain your response.    By the Fundamental Theorem of Calculus, so that .      What is the value of ? Explain your response.           On what intervals is increasing and on which is it decreasing?    Since , is increasing when and decreasing when either or .      Determine any relative maxima and minima of .    Aside from the endpoints, has a relative minimum at and a relative maximum at .      Find the exact values of to complete the table below.              0  1  2  3  4  5  6  7                             0  1  2  3  4  5  6  7     1  0  -1  0  1.5  2  1.5  1        Sketch a graph of on the right above.       f(x,y) = chi_oc(-4,1,x)*(-2*x) + chi_cc(1,3,x)*2*(x-2) + chi_cc(3,6,x)*(5-x)+chi_cc(6,7,x)*(x-7)              The Fresnel integral function is defined by and is used in the study of optics.     What is ?     since the interval of integration has no width.       What is ? Is increasing or decreasing at ?    By the Fundamental Theorem of Calculus, , so . Since this is positive, is increasing at .      By looking at a graph of , find the first relative maximum to the right of . What is the value of at this relative maximum?     changes from positive to negative when , so the first relative maximum is at . There, .      Find the first relative minimum to the right of . What is the value of at this relative minimum?     changes from negative to positive when , so the first relative minimum is at . There, .      Find the second relative maximum to the right of and the value of at this relative maximum.     again changes from positive to negative when , so the second relative maximum is at . There, .      Use a Taylor series to estimate to an accuracy of .    Starting with , we have and then . The last term is less thatn so we can approximate . Desmos says that the value of the integral is so our approximation is accurate to within as requested.      "
+},
+{
+  "id": "activities-48-2",
+  "level": "2",
+  "url": "activities-48.html#activities-48-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Shown below on the left is the graph of a function .          y=g(t)                 We will define a new function by      What is the value of ? Explain your response.    By the Fundamental Theorem of Calculus, so that .      What is the value of ? Explain your response.           On what intervals is increasing and on which is it decreasing?    Since , is increasing when and decreasing when either or .      Determine any relative maxima and minima of .    Aside from the endpoints, has a relative minimum at and a relative maximum at .      Find the exact values of to complete the table below.              0  1  2  3  4  5  6  7                             0  1  2  3  4  5  6  7     1  0  -1  0  1.5  2  1.5  1        Sketch a graph of on the right above.       f(x,y) = chi_oc(-4,1,x)*(-2*x) + chi_cc(1,3,x)*2*(x-2) + chi_cc(3,6,x)*(5-x)+chi_cc(6,7,x)*(x-7)           "
+},
+{
+  "id": "activities-48-3",
+  "level": "2",
+  "url": "activities-48.html#activities-48-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The Fresnel integral function is defined by and is used in the study of optics.     What is ?     since the interval of integration has no width.       What is ? Is increasing or decreasing at ?    By the Fundamental Theorem of Calculus, , so . Since this is positive, is increasing at .      By looking at a graph of , find the first relative maximum to the right of . What is the value of at this relative maximum?     changes from positive to negative when , so the first relative maximum is at . There, .      Find the first relative minimum to the right of . What is the value of at this relative minimum?     changes from negative to positive when , so the first relative minimum is at . There, .      Find the second relative maximum to the right of and the value of at this relative maximum.     again changes from positive to negative when , so the second relative maximum is at . There, .      Use a Taylor series to estimate to an accuracy of .    Starting with , we have and then . The last term is less thatn so we can approximate . Desmos says that the value of the integral is so our approximation is accurate to within as requested.     "
 }
 ]
 

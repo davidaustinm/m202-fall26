@@ -1924,7 +1924,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Taylor Series",
-  "body": " Taylor Series    The process we used to find the Taylor series for can be used for many other functions.     Find the Taylor series for using this approach.      Graph the Taylor polynomial and . On approximately what interval are they within units of one another? To answer this, perhaps you could graph .      Now graph the Taylor polynomial and . On approximately what interval are they within units of one another.      How about ? On approximately what interval is within units of ?       Let's now use what we just found to write the Taylor series for .     One way to do this is to rewrite the Taylor series for the cosine function in terms of , that is, write , and then set .      The integral is one that can't be evaluated by antidifferentiating. We can, however, integrate the Taylor series for . Go ahead and do that to find a series representation of .      Approximate the integral by adding together the first five nonzero terms. How does this approximation compare to the approximation you get from Desmos?       Let's now work with .     Find the Taylor series for by computing its derivatives.      Now evaluate the series at to get a series representation of .      What does your calculator\/Desmos give you for an approximate value of ?      Let's form a series of approximations by adding together successively more terms in the series for this value.       Approximation with terms                            What do you notice about the behavior of the series approximations compared to the value of that Desmos gives you?     "
+  "body": " Taylor Series    The process we used to find the Taylor series for can be used for many other functions.     Find the Taylor series for using this approach.    Computing derivatives at , we have The pattern repeats, so       Graph the Taylor polynomial and . On approximately what interval are they within units of one another? To answer this, perhaps you could graph .     . The error is approximately , so is within of on roughly .      Now graph the Taylor polynomial and . On approximately what interval are they within units of one another.     . The error is approximately , so is within of on roughly .      How about ? On approximately what interval is within units of ?    Roughly . The higher-degree polynomials agree with over wider and wider intervals.       Let's now use what we just found to write the Taylor series for .     One way to do this is to rewrite the Taylor series for the cosine function in terms of , that is, write , and then set .    Substituting gives       The integral is one that can't be evaluated by antidifferentiating. We can, however, integrate the Taylor series for . Go ahead and do that to find a series representation of .    Integrating term by term and evaluating from 0 to 1 shows us that       Approximate the integral by adding together the first five nonzero terms. How does this approximation compare to the approximation you get from Desmos?     . Desmos gives the same value to five decimal places.       Let's now work with .     Find the Taylor series for by computing its derivatives.    We have . This leads us to .      Now evaluate the series at to get a series representation of .    Replacing by leads us to .      What does your calculator\/Desmos give you for an approximate value of ?     .      Let's form a series of approximations by adding together successively more terms in the series for this value.       Approximation with terms                            What do you notice about the behavior of the series approximations compared to the value of that Desmos gives you?         Approximation with terms                            The partial sums alternately overshoot and undershoot , converging toward it.     "
 },
 {
   "id": "activities-45-2",
@@ -1933,7 +1933,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  The process we used to find the Taylor series for can be used for many other functions.     Find the Taylor series for using this approach.      Graph the Taylor polynomial and . On approximately what interval are they within units of one another? To answer this, perhaps you could graph .      Now graph the Taylor polynomial and . On approximately what interval are they within units of one another.      How about ? On approximately what interval is within units of ?    "
+  "body": "  The process we used to find the Taylor series for can be used for many other functions.     Find the Taylor series for using this approach.    Computing derivatives at , we have The pattern repeats, so       Graph the Taylor polynomial and . On approximately what interval are they within units of one another? To answer this, perhaps you could graph .     . The error is approximately , so is within of on roughly .      Now graph the Taylor polynomial and . On approximately what interval are they within units of one another.     . The error is approximately , so is within of on roughly .      How about ? On approximately what interval is within units of ?    Roughly . The higher-degree polynomials agree with over wider and wider intervals.    "
 },
 {
   "id": "activities-45-3",
@@ -1942,7 +1942,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  Let's now use what we just found to write the Taylor series for .     One way to do this is to rewrite the Taylor series for the cosine function in terms of , that is, write , and then set .      The integral is one that can't be evaluated by antidifferentiating. We can, however, integrate the Taylor series for . Go ahead and do that to find a series representation of .      Approximate the integral by adding together the first five nonzero terms. How does this approximation compare to the approximation you get from Desmos?    "
+  "body": "  Let's now use what we just found to write the Taylor series for .     One way to do this is to rewrite the Taylor series for the cosine function in terms of , that is, write , and then set .    Substituting gives       The integral is one that can't be evaluated by antidifferentiating. We can, however, integrate the Taylor series for . Go ahead and do that to find a series representation of .    Integrating term by term and evaluating from 0 to 1 shows us that       Approximate the integral by adding together the first five nonzero terms. How does this approximation compare to the approximation you get from Desmos?     . Desmos gives the same value to five decimal places.    "
 },
 {
   "id": "activities-45-4",
@@ -1951,7 +1951,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
-  "body": "  Let's now work with .     Find the Taylor series for by computing its derivatives.      Now evaluate the series at to get a series representation of .      What does your calculator\/Desmos give you for an approximate value of ?      Let's form a series of approximations by adding together successively more terms in the series for this value.       Approximation with terms                            What do you notice about the behavior of the series approximations compared to the value of that Desmos gives you?    "
+  "body": "  Let's now work with .     Find the Taylor series for by computing its derivatives.    We have . This leads us to .      Now evaluate the series at to get a series representation of .    Replacing by leads us to .      What does your calculator\/Desmos give you for an approximate value of ?     .      Let's form a series of approximations by adding together successively more terms in the series for this value.       Approximation with terms                            What do you notice about the behavior of the series approximations compared to the value of that Desmos gives you?         Approximation with terms                            The partial sums alternately overshoot and undershoot , converging toward it.    "
 },
 {
   "id": "activities-46",
@@ -1960,7 +1960,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Taylor series",
-  "body": " Taylor series    Let's start with the geometric series .     Find the Taylor series for by making the substitution . Be sure to write an expression for the general term.      Use this to find the Taylor series, including an expression for the general term, for .      Write the series for . How many terms would you need to estimate this with an error less than 0.001?      Write the series for . How many terms would you need to estimate this with an error less than 0.001? Go ahead and evaluate your sum and verify that its error, the amount that it differs from is less than 0.001.       We previously found the Taylor series .  Use the Taylor series for to estimate with an error less than 0.0001. Explain how you know the error satisfies this condition.      We will use the same idea to evaluate the integral .  Start with the series representation of to obtain the series representation of , then multiply by and integrate. Find the general term, determine how many terms you would need to estimate the integral with an error less than , then form the estimate.      Remember that .     Using the definition of the factorial, explain why and why .      We have seen the Taylor series Differentiate the Taylor series of and explain why .     "
+  "body": " Taylor series    Let's start with the geometric series .     Find the Taylor series for by making the substitution . Be sure to write an expression for the general term.    Substituting gives .      Use this to find the Taylor series, including an expression for the general term, for .    Integrating term by term shows us that       Write the series for . How many terms would you need to estimate this with an error less than 0.001?     This is an alternating series, so the error is less than the first term omitted. We need for that term, so . We need the terms with , which is 500 terms. The first omitted term is then .      Write the series for . How many terms would you need to estimate this with an error less than 0.001? Go ahead and evaluate your sum and verify that its error, the amount that it differs from is less than 0.001.     The terms are approximately , , , , and . Since the series alternates, using the first four terms gives an error less than . The estimate is Since , the error is about , which is less than .       We previously found the Taylor series .  Use the Taylor series for to estimate with an error less than 0.0001. Explain how you know the error satisfies this condition.     . The terms are , , , and . The series alternates, so using the first three terms gives an error less than . Our estimate is In fact, .      We will use the same idea to evaluate the integral .  Start with the series representation of to obtain the series representation of , then multiply by and integrate. Find the general term, determine how many terms you would need to estimate the integral with an error less than , then form the estimate.    Since , we have The terms are approximately , , , and . The series alternates, so the first three terms give an error less than . The estimate is       Remember that .     Using the definition of the factorial, explain why and why .    Since , we have . In the same way, so .      We have seen the Taylor series Differentiate the Taylor series of and explain why .    Differentiating term by term, the general term becomes , which is the Taylor series for again.     "
 },
 {
   "id": "activities-46-2",
@@ -1969,7 +1969,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  Let's start with the geometric series .     Find the Taylor series for by making the substitution . Be sure to write an expression for the general term.      Use this to find the Taylor series, including an expression for the general term, for .      Write the series for . How many terms would you need to estimate this with an error less than 0.001?      Write the series for . How many terms would you need to estimate this with an error less than 0.001? Go ahead and evaluate your sum and verify that its error, the amount that it differs from is less than 0.001.    "
+  "body": "  Let's start with the geometric series .     Find the Taylor series for by making the substitution . Be sure to write an expression for the general term.    Substituting gives .      Use this to find the Taylor series, including an expression for the general term, for .    Integrating term by term shows us that       Write the series for . How many terms would you need to estimate this with an error less than 0.001?     This is an alternating series, so the error is less than the first term omitted. We need for that term, so . We need the terms with , which is 500 terms. The first omitted term is then .      Write the series for . How many terms would you need to estimate this with an error less than 0.001? Go ahead and evaluate your sum and verify that its error, the amount that it differs from is less than 0.001.     The terms are approximately , , , , and . Since the series alternates, using the first four terms gives an error less than . The estimate is Since , the error is about , which is less than .    "
 },
 {
   "id": "activities-46-3",
@@ -1978,7 +1978,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  We previously found the Taylor series .  Use the Taylor series for to estimate with an error less than 0.0001. Explain how you know the error satisfies this condition.   "
+  "body": "  We previously found the Taylor series .  Use the Taylor series for to estimate with an error less than 0.0001. Explain how you know the error satisfies this condition.     . The terms are , , , and . The series alternates, so using the first three terms gives an error less than . Our estimate is In fact, .   "
 },
 {
   "id": "activities-46-4",
@@ -1987,7 +1987,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
-  "body": "  We will use the same idea to evaluate the integral .  Start with the series representation of to obtain the series representation of , then multiply by and integrate. Find the general term, determine how many terms you would need to estimate the integral with an error less than , then form the estimate.   "
+  "body": "  We will use the same idea to evaluate the integral .  Start with the series representation of to obtain the series representation of , then multiply by and integrate. Find the general term, determine how many terms you would need to estimate the integral with an error less than , then form the estimate.    Since , we have The terms are approximately , , , and . The series alternates, so the first three terms give an error less than . The estimate is    "
 },
 {
   "id": "activities-46-5",
@@ -1996,7 +1996,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "",
-  "body": "  Remember that .     Using the definition of the factorial, explain why and why .      We have seen the Taylor series Differentiate the Taylor series of and explain why .    "
+  "body": "  Remember that .     Using the definition of the factorial, explain why and why .    Since , we have . In the same way, so .      We have seen the Taylor series Differentiate the Taylor series of and explain why .    Differentiating term by term, the general term becomes , which is the Taylor series for again.    "
 },
 {
   "id": "activities-47",
@@ -2042,6 +2042,33 @@ var ptx_lunr_docs = [
   "number": "4",
   "title": "",
   "body": "  We can use Taylor series to evaluate limits that may be difficult otherwise.     Write out the first few terms of the Taylor series for and use it to write a series for .      Use this series to evaluate the limit     "
+},
+{
+  "id": "activities-48",
+  "level": "1",
+  "url": "activities-48.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Review",
+  "body": " Review    Shown below on the left is the graph of a function .          y=g(t)                 We will define a new function by      What is the value of ? Explain your response.      What is the value of ? Explain your response.      On what intervals is increasing and on which is it decreasing?      Determine any relative maxima and minima of .      Find the exact values of to complete the table below.              0  1  2  3  4  5  6  7                   Sketch a graph of on the right above.       The Fresnel integral function is defined by and is used in the study of optics.     What is ?       What is ? Is increasing or decreasing at ?      By looking at a graph of , find the first relative maximum to the right of . What is the value of at this relative maximum?      Find the first relative minimum to the right of . What is the value of at this relative minimum?      Find the second relative maximum to the right of and the value of at this relative maximum.      Use a Taylor series to estimate to an accuracy of .      "
+},
+{
+  "id": "activities-48-2",
+  "level": "2",
+  "url": "activities-48.html#activities-48-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Shown below on the left is the graph of a function .          y=g(t)                 We will define a new function by      What is the value of ? Explain your response.      What is the value of ? Explain your response.      On what intervals is increasing and on which is it decreasing?      Determine any relative maxima and minima of .      Find the exact values of to complete the table below.              0  1  2  3  4  5  6  7                   Sketch a graph of on the right above.    "
+},
+{
+  "id": "activities-48-3",
+  "level": "2",
+  "url": "activities-48.html#activities-48-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The Fresnel integral function is defined by and is used in the study of optics.     What is ?       What is ? Is increasing or decreasing at ?      By looking at a graph of , find the first relative maximum to the right of . What is the value of at this relative maximum?      Find the first relative minimum to the right of . What is the value of at this relative minimum?      Find the second relative maximum to the right of and the value of at this relative maximum.      Use a Taylor series to estimate to an accuracy of .     "
 }
 ]
 

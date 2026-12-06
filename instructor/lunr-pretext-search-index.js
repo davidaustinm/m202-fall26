@@ -2069,6 +2069,96 @@ var ptx_lunr_docs = [
   "number": "2",
   "title": "",
   "body": "  The Fresnel integral function is defined by and is used in the study of optics.     What is ?     since the interval of integration has no width.       What is ? Is increasing or decreasing at ?    By the Fundamental Theorem of Calculus, , so . Since this is positive, is increasing at .      By looking at a graph of , find the first relative maximum to the right of . What is the value of at this relative maximum?     changes from positive to negative when , so the first relative maximum is at . There, .      Find the first relative minimum to the right of . What is the value of at this relative minimum?     changes from negative to positive when , so the first relative minimum is at . There, .      Find the second relative maximum to the right of and the value of at this relative maximum.     again changes from positive to negative when , so the second relative maximum is at . There, .      Use a Taylor series to estimate to an accuracy of .    Starting with , we have and then . The last term is less thatn so we can approximate . Desmos says that the value of the integral is so our approximation is accurate to within as requested.     "
+},
+{
+  "id": "activities-49",
+  "level": "1",
+  "url": "activities-49.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Review",
+  "body": " Review    Find the following antiderivatives:          With and ,            We integrate by parts with . Therefore            With and ,             .           With and ,            Integrating by parts twice,        Consider the shaded region below bounded by the curves and . Set up an integral that gives the shaded area and then evaluate it.     f(y)=y^2-1  g(y)=y+1                It is easiest to slice horizontally. The line is , and the curves intersect when , or , which means that and . The line is on the right so the area is       Suppose you have a beam that is 50 centimeters long and whose density centimeters from the left end is grams per centimeter.     Draw a long thin beam along with a representative slice whose width is . What is the mass of this slice?    The mass of the slice is grams.      Find the total mass of the beam.           Find the center of mass of the beam.    Integrating by parts gives The center of mass is from the left end.      Where should you cut the beam so that the two pieces have equal mass?    We need a cut at where the mass to the left is half the total: This gives , so and cm from the left end.       Suppose that you form a water tank by spinning the portion of the graph between and about the -axis where the units are measured in meters.     Sketch this situation and draw a representative slice whose height is . What is the volume of this slice?    At height , the slice is a disk whose radius is . Its volume is therefore cubic meters.      What is the mass of this slice (the density of water is 1000 kg\/m )?    The mass of the slice is kilograms.      If the water is filled to a depth of 3 meters, what is the volume of water in the tank?           How much work is required to raise this slice of water to the top of the tank?    The top of the tank is at so a slice at height is lifted meters. This means that the work is .      How much work is required to pump the water out to the top of the tank?           Find the center of mass of the water.    The total mass is kg. We also need to evaluate so the center of mass is at height       Assume that all the mass of the water is concentrated at the center of mass. Find the amount of work required to raise all the mass from the center of mass to the top of the tank. Verify that this is the same as the amount of work required to pump all the water to the top of the tank.    Raising a mass of kg from to the top at requires , which agrees with the work found by integrating.     "
+},
+{
+  "id": "activities-49-2",
+  "level": "2",
+  "url": "activities-49.html#activities-49-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find the following antiderivatives:          With and ,            We integrate by parts with . Therefore            With and ,             .           With and ,            Integrating by parts twice,     "
+},
+{
+  "id": "activities-49-3",
+  "level": "2",
+  "url": "activities-49.html#activities-49-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Consider the shaded region below bounded by the curves and . Set up an integral that gives the shaded area and then evaluate it.     f(y)=y^2-1  g(y)=y+1                It is easiest to slice horizontally. The line is , and the curves intersect when , or , which means that and . The line is on the right so the area is    "
+},
+{
+  "id": "activities-49-4",
+  "level": "2",
+  "url": "activities-49.html#activities-49-4",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Suppose you have a beam that is 50 centimeters long and whose density centimeters from the left end is grams per centimeter.     Draw a long thin beam along with a representative slice whose width is . What is the mass of this slice?    The mass of the slice is grams.      Find the total mass of the beam.           Find the center of mass of the beam.    Integrating by parts gives The center of mass is from the left end.      Where should you cut the beam so that the two pieces have equal mass?    We need a cut at where the mass to the left is half the total: This gives , so and cm from the left end.    "
+},
+{
+  "id": "activities-49-5",
+  "level": "2",
+  "url": "activities-49.html#activities-49-5",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Suppose that you form a water tank by spinning the portion of the graph between and about the -axis where the units are measured in meters.     Sketch this situation and draw a representative slice whose height is . What is the volume of this slice?    At height , the slice is a disk whose radius is . Its volume is therefore cubic meters.      What is the mass of this slice (the density of water is 1000 kg\/m )?    The mass of the slice is kilograms.      If the water is filled to a depth of 3 meters, what is the volume of water in the tank?           How much work is required to raise this slice of water to the top of the tank?    The top of the tank is at so a slice at height is lifted meters. This means that the work is .      How much work is required to pump the water out to the top of the tank?           Find the center of mass of the water.    The total mass is kg. We also need to evaluate so the center of mass is at height       Assume that all the mass of the water is concentrated at the center of mass. Find the amount of work required to raise all the mass from the center of mass to the top of the tank. Verify that this is the same as the amount of work required to pump all the water to the top of the tank.    Raising a mass of kg from to the top at requires , which agrees with the work found by integrating.    "
+},
+{
+  "id": "activities-50",
+  "level": "1",
+  "url": "activities-50.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Review",
+  "body": " Final Review    Consider the differential equation      Sketch a slope field for this equation and identify any equilibrium solutions. For each equilibrium, determine whether it is stable or unstable.       f(t,y)=4*y-y^2               Since , the equilibrium solutions are and . The slope is negative when , positive when , and negative when . Solutions move away from , so it is unstable, and toward , so it is stable.      If , use Euler's method with a step size of 0.1 to estimate the value .    At each step, and .              0.0  1.0  3.0  0.3    0.1  1.3  3.51  0.351    0.2  1.651  3.8782  0.3878    0.3  2.0388  3.9985  0.3998    0.4  2.4387  ---  ---    Therefore, .       Find the solution to the following initial value problems.          Separating variables, Since , and .           Separating variables, Since , so . Because is positive, .       Suppose that you take out a $125,000 mortgage at an annual interest rate of 4% and that you pay it off at the rate of dollars per year, which we will assume you are doing continuously.     Set up a differential equation to describe the amount that you owe after years.           If you want to pay off the mortgage in 30 years, at what rate should you pay?    Solving the initial value problem, we have Setting and solving for gives       If you want to pay off the mortgage in 20 years, at what rate should you pay?    Setting gives       What is the total amount that you pay under each of these scenarios?    Over 30 years, you pay about . Over 20 years, you pay about .       Suppose that the amount of a drug in a patient's bloodstream decreases at a rate proportional to the amount in the patient's bloodstream. Suppose that you know that the half-life of a particular drug is 10 hours.     If 20 milligrams of this drug are continuously given to the patient every hour, how much is in the bloodstream after a very long time?    Without the drug being given, . The half-life tells us , so . With the drug given continuously, The stable equilibrium is which is the amount after a very long time.      Assuming the drug is not present in the bloodstream initially, how long does it take before there are 50 mg in the bloodstream?    Solving with gives Setting gives , so      "
+},
+{
+  "id": "activities-50-2",
+  "level": "2",
+  "url": "activities-50.html#activities-50-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Consider the differential equation      Sketch a slope field for this equation and identify any equilibrium solutions. For each equilibrium, determine whether it is stable or unstable.       f(t,y)=4*y-y^2               Since , the equilibrium solutions are and . The slope is negative when , positive when , and negative when . Solutions move away from , so it is unstable, and toward , so it is stable.      If , use Euler's method with a step size of 0.1 to estimate the value .    At each step, and .              0.0  1.0  3.0  0.3    0.1  1.3  3.51  0.351    0.2  1.651  3.8782  0.3878    0.3  2.0388  3.9985  0.3998    0.4  2.4387  ---  ---    Therefore, .    "
+},
+{
+  "id": "activities-50-3",
+  "level": "2",
+  "url": "activities-50.html#activities-50-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find the solution to the following initial value problems.          Separating variables, Since , and .           Separating variables, Since , so . Because is positive, .    "
+},
+{
+  "id": "activities-50-4",
+  "level": "2",
+  "url": "activities-50.html#activities-50-4",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Suppose that you take out a $125,000 mortgage at an annual interest rate of 4% and that you pay it off at the rate of dollars per year, which we will assume you are doing continuously.     Set up a differential equation to describe the amount that you owe after years.           If you want to pay off the mortgage in 30 years, at what rate should you pay?    Solving the initial value problem, we have Setting and solving for gives       If you want to pay off the mortgage in 20 years, at what rate should you pay?    Setting gives       What is the total amount that you pay under each of these scenarios?    Over 30 years, you pay about . Over 20 years, you pay about .    "
+},
+{
+  "id": "activities-50-5",
+  "level": "2",
+  "url": "activities-50.html#activities-50-5",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Suppose that the amount of a drug in a patient's bloodstream decreases at a rate proportional to the amount in the patient's bloodstream. Suppose that you know that the half-life of a particular drug is 10 hours.     If 20 milligrams of this drug are continuously given to the patient every hour, how much is in the bloodstream after a very long time?    Without the drug being given, . The half-life tells us , so . With the drug given continuously, The stable equilibrium is which is the amount after a very long time.      Assuming the drug is not present in the bloodstream initially, how long does it take before there are 50 mg in the bloodstream?    Solving with gives Setting gives , so     "
 }
 ]
 

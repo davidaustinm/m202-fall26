@@ -2069,6 +2069,96 @@ var ptx_lunr_docs = [
   "number": "2",
   "title": "",
   "body": "  The Fresnel integral function is defined by and is used in the study of optics.     What is ?       What is ? Is increasing or decreasing at ?      By looking at a graph of , find the first relative maximum to the right of . What is the value of at this relative maximum?      Find the first relative minimum to the right of . What is the value of at this relative minimum?      Find the second relative maximum to the right of and the value of at this relative maximum.      Use a Taylor series to estimate to an accuracy of .     "
+},
+{
+  "id": "activities-49",
+  "level": "1",
+  "url": "activities-49.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Review",
+  "body": " Review    Find the following antiderivatives:                                                Consider the shaded region below bounded by the curves and . Set up an integral that gives the shaded area and then evaluate it.     f(y)=y^2-1  g(y)=y+1                  Suppose you have a beam that is 50 centimeters long and whose density centimeters from the left end is grams per centimeter.     Draw a long thin beam along with a representative slice whose width is . What is the mass of this slice?      Find the total mass of the beam.      Find the center of mass of the beam.      Where should you cut the beam so that the two pieces have equal mass?       Suppose that you form a water tank by spinning the portion of the graph between and about the -axis where the units are measured in meters.     Sketch this situation and draw a representative slice whose height is . What is the volume of this slice?      What is the mass of this slice (the density of water is 1000 kg\/m )?      If the water is filled to a depth of 3 meters, what is the volume of water in the tank?      How much work is required to raise this slice of water to the top of the tank?      How much work is required to pump the water out to the top of the tank?      Find the center of mass of the water.      Assume that all the mass of the water is concentrated at the center of mass. Find the amount of work required to raise all the mass from the center of mass to the top of the tank. Verify that this is the same as the amount of work required to pump all the water to the top of the tank.     "
+},
+{
+  "id": "activities-49-2",
+  "level": "2",
+  "url": "activities-49.html#activities-49-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find the following antiderivatives:                                             "
+},
+{
+  "id": "activities-49-3",
+  "level": "2",
+  "url": "activities-49.html#activities-49-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Consider the shaded region below bounded by the curves and . Set up an integral that gives the shaded area and then evaluate it.     f(y)=y^2-1  g(y)=y+1               "
+},
+{
+  "id": "activities-49-4",
+  "level": "2",
+  "url": "activities-49.html#activities-49-4",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Suppose you have a beam that is 50 centimeters long and whose density centimeters from the left end is grams per centimeter.     Draw a long thin beam along with a representative slice whose width is . What is the mass of this slice?      Find the total mass of the beam.      Find the center of mass of the beam.      Where should you cut the beam so that the two pieces have equal mass?    "
+},
+{
+  "id": "activities-49-5",
+  "level": "2",
+  "url": "activities-49.html#activities-49-5",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Suppose that you form a water tank by spinning the portion of the graph between and about the -axis where the units are measured in meters.     Sketch this situation and draw a representative slice whose height is . What is the volume of this slice?      What is the mass of this slice (the density of water is 1000 kg\/m )?      If the water is filled to a depth of 3 meters, what is the volume of water in the tank?      How much work is required to raise this slice of water to the top of the tank?      How much work is required to pump the water out to the top of the tank?      Find the center of mass of the water.      Assume that all the mass of the water is concentrated at the center of mass. Find the amount of work required to raise all the mass from the center of mass to the top of the tank. Verify that this is the same as the amount of work required to pump all the water to the top of the tank.    "
+},
+{
+  "id": "activities-50",
+  "level": "1",
+  "url": "activities-50.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Review",
+  "body": " Final Review    Consider the differential equation      Sketch a slope field for this equation and identify any equilibrium solutions. For each equilibrium, determine whether it is stable or unstable.      If , use Euler's method with a step size of 0.1 to estimate the value .       Find the solution to the following initial value problems.                    Suppose that you take out a $125,000 mortgage at an annual interest rate of 4% and that you pay it off at the rate of dollars per year, which we will assume you are doing continuously.     Set up a differential equation to describe the amount that you owe after years.      If you want to pay off the mortgage in 30 years, at what rate should you pay?      If you want to pay off the mortgage in 20 years, at what rate should you pay?      What is the total amount that you pay under each of these scenarios?       Suppose that the amount of a drug in a patient's bloodstream decreases at a rate proportional to the amount in the patient's bloodstream. Suppose that you know that the half-life of a particular drug is 10 hours.     If 20 milligrams of this drug are continuously given to the patient every hour, how much is in the bloodstream after a very long time?      Assuming the drug is not present in the bloodstream initially, how long does it take before there are 50 mg in the bloodstream?     "
+},
+{
+  "id": "activities-50-2",
+  "level": "2",
+  "url": "activities-50.html#activities-50-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Consider the differential equation      Sketch a slope field for this equation and identify any equilibrium solutions. For each equilibrium, determine whether it is stable or unstable.      If , use Euler's method with a step size of 0.1 to estimate the value .    "
+},
+{
+  "id": "activities-50-3",
+  "level": "2",
+  "url": "activities-50.html#activities-50-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find the solution to the following initial value problems.                 "
+},
+{
+  "id": "activities-50-4",
+  "level": "2",
+  "url": "activities-50.html#activities-50-4",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Suppose that you take out a $125,000 mortgage at an annual interest rate of 4% and that you pay it off at the rate of dollars per year, which we will assume you are doing continuously.     Set up a differential equation to describe the amount that you owe after years.      If you want to pay off the mortgage in 30 years, at what rate should you pay?      If you want to pay off the mortgage in 20 years, at what rate should you pay?      What is the total amount that you pay under each of these scenarios?    "
+},
+{
+  "id": "activities-50-5",
+  "level": "2",
+  "url": "activities-50.html#activities-50-5",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Suppose that the amount of a drug in a patient's bloodstream decreases at a rate proportional to the amount in the patient's bloodstream. Suppose that you know that the half-life of a particular drug is 10 hours.     If 20 milligrams of this drug are continuously given to the patient every hour, how much is in the bloodstream after a very long time?      Assuming the drug is not present in the bloodstream initially, how long does it take before there are 50 mg in the bloodstream?    "
 }
 ]
 

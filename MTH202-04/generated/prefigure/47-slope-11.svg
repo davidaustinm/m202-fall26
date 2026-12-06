@@ -1,0 +1,425 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="47-slope-figure" width="330" height="310" viewBox="0 0 330 310">
+  <defs>
+    <clipPath id="47-slope-__clipPath-0">
+      <rect x="5.0" y="5.0" width="320.0" height="300.0"/>
+    </clipPath>
+    <clipPath id="47-slope-__clipPath-1">
+      <rect x="5.0" y="5.0" width="320.0" height="300.0"/>
+    </clipPath>
+  </defs>
+  <g id="47-slope-grid-axes">
+    <g id="47-slope-grid" stroke="#ccc" stroke-width="1">
+      <line x1="40.6" y1="305.0" x2="40.6" y2="5.0"/>
+      <line x1="111.7" y1="305.0" x2="111.7" y2="5.0"/>
+      <line x1="182.8" y1="305.0" x2="182.8" y2="5.0"/>
+      <line x1="253.9" y1="305.0" x2="253.9" y2="5.0"/>
+      <line x1="325.0" y1="305.0" x2="325.0" y2="5.0"/>
+      <line x1="5.0" y1="305.0" x2="325.0" y2="305.0"/>
+      <line x1="5.0" y1="262.1" x2="325.0" y2="262.1"/>
+      <line x1="5.0" y1="219.3" x2="325.0" y2="219.3"/>
+      <line x1="5.0" y1="176.4" x2="325.0" y2="176.4"/>
+      <line x1="5.0" y1="133.6" x2="325.0" y2="133.6"/>
+      <line x1="5.0" y1="90.7" x2="325.0" y2="90.7"/>
+      <line x1="5.0" y1="47.9" x2="325.0" y2="47.9"/>
+      <line x1="5.0" y1="5.0" x2="325.0" y2="5.0"/>
+    </g>
+    <g id="47-slope-axes" stroke="black" stroke-width="2">
+      <line id="47-slope-__line-13" x1="5.0" y1="262.1" x2="325.0" y2="262.1" stroke="black" stroke-width="2"/>
+      <g>
+        <line id="47-slope-__line-14" x1="111.7" y1="265.1" x2="111.7" y2="259.1"/>
+        <line id="47-slope-__line-15" x1="182.8" y1="265.1" x2="182.8" y2="259.1"/>
+        <line id="47-slope-__line-16" x1="253.9" y1="265.1" x2="253.9" y2="259.1"/>
+      </g>
+      <line id="47-slope-__line-17" x1="40.6" y1="305.0" x2="40.6" y2="5.0" stroke="black" stroke-width="2"/>
+      <g>
+        <line id="47-slope-__line-18" x1="37.6" y1="176.4" x2="43.6" y2="176.4"/>
+        <line id="47-slope-__line-19" x1="37.6" y1="90.7" x2="43.6" y2="90.7"/>
+      </g>
+    </g>
+    <g id="47-slope-__label-0" transform="translate(321.0,258.1) translate(-6.5,-11.5)">
+      <g id="47-slope-__g-0">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="6.536px" height="11.528px" role="img" focusable="false" viewBox="0 -626 361 637" x="0.0" y="0.0">
+          <defs>
+            <path id="47-slope-MJX-2-NCM-I-1D461" d="M330 419C330 428 320 433 299 433L218 433C244 537 257 591 257 595C257 616 246 626 225 626C202 626 188 613 182 587L145 433L56 433C34 433 23 432 23 411C23 400 33 395 54 395L135 395C86 200 62 97 62 84C62 28 100-11 156-11C194-11 227 6 256 41C280 70 297 98 308 125C312 136 314 142 314 145C314 154 309 159 299 159C291 159 285 154 281 143C247 60 206 19 157 19C140 19 131 33 131 60C131 75 133 91 137 107L208 395L297 395C323 395 330 397 330 419Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:t" data-semantic-speech="t">
+                <use data-c="1D461" xlink:href="#47-slope-MJX-2-NCM-I-1D461"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="47-slope-__label-1" transform="translate(44.6,9.0) translate(0.0,-0.0)">
+      <g id="47-slope-__g-1">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+          <defs>
+            <path id="47-slope-MJX-3-NCM-I-1D466" d="M163 442C118 442 83 417 58 367C39 328 29 301 29 286C29 277 34 272 45 272C59 272 60 278 64 293C87 372 119 412 160 412C173 412 180 403 180 385C180 369 175 346 164 317C126 214 107 145 107 108C107 32 154-13 231-13C264-13 295-1 323 23C288-109 233-175 158-175C124-175 101-164 89-142C129-140 149-121 149-85C149-60 136-47 109-47C72-47 50-78 50-115C50-170 100-205 158-205C273-205 367-99 392-1L486 377C489 388 490 396 490 401C490 421 479 431 458 431C442 431 429 423 420 408C414 387 409 369 406 354L342 97C332 61 279 16 234 16C196 16 177 41 177 92C177 134 194 198 227 284C240 319 247 343 247 357C247 406 212 442 163 442Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:y" data-semantic-speech="y">
+                <use data-c="1D466" xlink:href="#47-slope-MJX-3-NCM-I-1D466"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="47-slope-__label-2" transform="translate(111.7,273.1) translate(-11.6,-0.0)">
+      <g id="47-slope-__g-2">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="23.128px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1278 688" x="0.0" y="0.0">
+          <defs>
+            <path id="47-slope-MJX-4-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+            <path id="47-slope-MJX-4-NCM-N-2E" d="M192 53C192 82 168 106 139 106C110 106 86 82 86 53C86 24 110 0 139 0C168 0 192 24 192 53Z"/>
+            <path id="47-slope-MJX-4-NCM-N-35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{0.5}" data-semantic-speech="0.5">
+                <use data-c="30" xlink:href="#47-slope-MJX-4-NCM-N-30"/>
+                <use data-c="2E" xlink:href="#47-slope-MJX-4-NCM-N-2E" transform="translate(500,0)"/>
+                <use data-c="35" xlink:href="#47-slope-MJX-4-NCM-N-35" transform="translate(778,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="47-slope-__label-3" transform="translate(182.8,273.1) translate(-4.5,-0.0)">
+      <g id="47-slope-__g-3">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="47-slope-MJX-5-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{1}" data-semantic-speech="1">
+                <use data-c="31" xlink:href="#47-slope-MJX-5-NCM-N-31"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="47-slope-__label-4" transform="translate(253.9,273.1) translate(-11.6,-0.0)">
+      <g id="47-slope-__g-4">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="23.128px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1278 688" x="0.0" y="0.0">
+          <defs>
+            <path id="47-slope-MJX-6-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+            <path id="47-slope-MJX-6-NCM-N-2E" d="M192 53C192 82 168 106 139 106C110 106 86 82 86 53C86 24 110 0 139 0C168 0 192 24 192 53Z"/>
+            <path id="47-slope-MJX-6-NCM-N-35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{1.5}" data-semantic-speech="1.5">
+                <use data-c="31" xlink:href="#47-slope-MJX-6-NCM-N-31"/>
+                <use data-c="2E" xlink:href="#47-slope-MJX-6-NCM-N-2E" transform="translate(500,0)"/>
+                <use data-c="35" xlink:href="#47-slope-MJX-6-NCM-N-35" transform="translate(778,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="47-slope-__label-5" transform="translate(29.6,176.4) translate(-9.0,-6.0)">
+      <g id="47-slope-__g-5">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="47-slope-MJX-7-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+                <use data-c="32" xlink:href="#47-slope-MJX-7-NCM-N-32"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="47-slope-__label-6" transform="translate(29.6,90.7) translate(-9.0,-6.1)">
+      <g id="47-slope-__g-6">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.256px" role="img" focusable="false" viewBox="0 -677 500 677" x="0.0" y="0.0">
+          <defs>
+            <path id="47-slope-MJX-8-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{4}" data-semantic-speech="4">
+                <use data-c="34" xlink:href="#47-slope-MJX-8-NCM-N-34"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <g id="47-slope-__slope-field-0">
+    <line id="47-slope-__line-20" x1="37.0" y1="299.6" x2="44.1" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-21" x1="36.1" y1="280.6" x2="45.0" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-22" x1="36.1" y1="262.1" x2="45.0" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-23" x1="36.1" y1="243.1" x2="45.0" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-24" x1="36.1" y1="223.3" x2="45.0" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-25" x1="36.1" y1="202.9" x2="45.0" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-26" x1="36.1" y1="181.8" x2="45.0" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-27" x1="36.1" y1="160.0" x2="45.0" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-28" x1="36.1" y1="137.6" x2="45.0" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-29" x1="36.1" y1="114.5" x2="45.0" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-30" x1="36.1" y1="90.7" x2="45.0" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-31" x1="36.1" y1="66.3" x2="45.0" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-32" x1="37.0" y1="42.5" x2="44.1" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-33" x1="38.4" y1="21.1" x2="42.7" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-34" x1="39.1" y1="-0.4" x2="42.0" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-35" x1="54.8" y1="299.6" x2="61.9" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-36" x1="53.9" y1="280.6" x2="62.8" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-37" x1="53.9" y1="262.1" x2="62.8" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-38" x1="53.9" y1="243.1" x2="62.8" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-39" x1="53.9" y1="223.3" x2="62.8" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-40" x1="53.9" y1="202.9" x2="62.8" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-41" x1="53.9" y1="181.8" x2="62.8" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-42" x1="53.9" y1="160.0" x2="62.8" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-43" x1="53.9" y1="137.6" x2="62.8" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-44" x1="53.9" y1="114.5" x2="62.8" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-45" x1="53.9" y1="90.7" x2="62.8" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-46" x1="53.9" y1="66.3" x2="62.8" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-47" x1="54.8" y1="42.5" x2="61.9" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-48" x1="56.2" y1="21.1" x2="60.5" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-49" x1="56.9" y1="-0.4" x2="59.8" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-50" x1="72.6" y1="299.6" x2="79.7" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-51" x1="71.7" y1="280.6" x2="80.5" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-52" x1="71.7" y1="262.1" x2="80.5" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-53" x1="71.7" y1="243.1" x2="80.5" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-54" x1="71.7" y1="223.3" x2="80.5" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-55" x1="71.7" y1="202.9" x2="80.5" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-56" x1="71.7" y1="181.8" x2="80.5" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-57" x1="71.7" y1="160.0" x2="80.5" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-58" x1="71.7" y1="137.6" x2="80.5" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-59" x1="71.7" y1="114.5" x2="80.5" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-60" x1="71.7" y1="90.7" x2="80.5" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-61" x1="71.7" y1="66.3" x2="80.5" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-62" x1="72.6" y1="42.5" x2="79.7" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-63" x1="73.9" y1="21.1" x2="78.3" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-64" x1="74.6" y1="-0.4" x2="77.6" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-65" x1="90.3" y1="299.6" x2="97.4" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-66" x1="89.5" y1="280.6" x2="98.3" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-67" x1="89.5" y1="262.1" x2="98.3" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-68" x1="89.5" y1="243.1" x2="98.3" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-69" x1="89.5" y1="223.3" x2="98.3" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-70" x1="89.5" y1="202.9" x2="98.3" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-71" x1="89.5" y1="181.8" x2="98.3" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-72" x1="89.5" y1="160.0" x2="98.3" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-73" x1="89.5" y1="137.6" x2="98.3" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-74" x1="89.5" y1="114.5" x2="98.3" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-75" x1="89.5" y1="90.7" x2="98.3" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-76" x1="89.5" y1="66.3" x2="98.3" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-77" x1="90.3" y1="42.5" x2="97.4" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-78" x1="91.7" y1="21.1" x2="96.1" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-79" x1="92.4" y1="-0.4" x2="95.4" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-80" x1="108.1" y1="299.6" x2="115.2" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-81" x1="107.2" y1="280.6" x2="116.1" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-82" x1="107.2" y1="262.1" x2="116.1" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-83" x1="107.2" y1="243.1" x2="116.1" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-84" x1="107.2" y1="223.3" x2="116.1" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-85" x1="107.2" y1="202.9" x2="116.1" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-86" x1="107.2" y1="181.8" x2="116.1" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-87" x1="107.2" y1="160.0" x2="116.1" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-88" x1="107.2" y1="137.6" x2="116.1" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-89" x1="107.2" y1="114.5" x2="116.1" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-90" x1="107.2" y1="90.7" x2="116.1" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-91" x1="107.2" y1="66.3" x2="116.1" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-92" x1="108.1" y1="42.5" x2="115.2" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-93" x1="109.5" y1="21.1" x2="113.8" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-94" x1="110.2" y1="-0.4" x2="113.1" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-95" x1="125.9" y1="299.6" x2="133.0" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-96" x1="125.0" y1="280.6" x2="133.9" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-97" x1="125.0" y1="262.1" x2="133.9" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-98" x1="125.0" y1="243.1" x2="133.9" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-99" x1="125.0" y1="223.3" x2="133.9" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-100" x1="125.0" y1="202.9" x2="133.9" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-101" x1="125.0" y1="181.8" x2="133.9" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-102" x1="125.0" y1="160.0" x2="133.9" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-103" x1="125.0" y1="137.6" x2="133.9" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-104" x1="125.0" y1="114.5" x2="133.9" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-105" x1="125.0" y1="90.7" x2="133.9" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-106" x1="125.0" y1="66.3" x2="133.9" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-107" x1="125.9" y1="42.5" x2="133.0" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-108" x1="127.3" y1="21.1" x2="131.6" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-109" x1="128.0" y1="-0.4" x2="130.9" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-110" x1="143.7" y1="299.6" x2="150.8" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-111" x1="142.8" y1="280.6" x2="151.7" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-112" x1="142.8" y1="262.1" x2="151.7" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-113" x1="142.8" y1="243.1" x2="151.7" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-114" x1="142.8" y1="223.3" x2="151.7" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-115" x1="142.8" y1="202.9" x2="151.7" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-116" x1="142.8" y1="181.8" x2="151.7" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-117" x1="142.8" y1="160.0" x2="151.7" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-118" x1="142.8" y1="137.6" x2="151.7" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-119" x1="142.8" y1="114.5" x2="151.7" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-120" x1="142.8" y1="90.7" x2="151.7" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-121" x1="142.8" y1="66.3" x2="151.7" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-122" x1="143.7" y1="42.5" x2="150.8" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-123" x1="145.1" y1="21.1" x2="149.4" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-124" x1="145.7" y1="-0.4" x2="148.7" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-125" x1="161.4" y1="299.6" x2="168.6" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-126" x1="160.6" y1="280.6" x2="169.4" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-127" x1="160.6" y1="262.1" x2="169.4" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-128" x1="160.6" y1="243.1" x2="169.4" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-129" x1="160.6" y1="223.3" x2="169.4" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-130" x1="160.6" y1="202.9" x2="169.4" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-131" x1="160.6" y1="181.8" x2="169.4" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-132" x1="160.6" y1="160.0" x2="169.4" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-133" x1="160.6" y1="137.6" x2="169.4" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-134" x1="160.6" y1="114.5" x2="169.4" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-135" x1="160.6" y1="90.7" x2="169.4" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-136" x1="160.6" y1="66.3" x2="169.4" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-137" x1="161.4" y1="42.5" x2="168.6" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-138" x1="162.8" y1="21.1" x2="167.2" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-139" x1="163.5" y1="-0.4" x2="166.5" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-140" x1="179.2" y1="299.6" x2="186.3" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-141" x1="178.3" y1="280.6" x2="187.2" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-142" x1="178.3" y1="262.1" x2="187.2" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-143" x1="178.3" y1="243.1" x2="187.2" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-144" x1="178.3" y1="223.3" x2="187.2" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-145" x1="178.3" y1="202.9" x2="187.2" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-146" x1="178.3" y1="181.8" x2="187.2" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-147" x1="178.3" y1="160.0" x2="187.2" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-148" x1="178.3" y1="137.6" x2="187.2" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-149" x1="178.3" y1="114.5" x2="187.2" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-150" x1="178.3" y1="90.7" x2="187.2" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-151" x1="178.3" y1="66.3" x2="187.2" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-152" x1="179.2" y1="42.5" x2="186.3" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-153" x1="180.6" y1="21.1" x2="184.9" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-154" x1="181.3" y1="-0.4" x2="184.3" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-155" x1="197.0" y1="299.6" x2="204.1" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-156" x1="196.1" y1="280.6" x2="205.0" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-157" x1="196.1" y1="262.1" x2="205.0" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-158" x1="196.1" y1="243.1" x2="205.0" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-159" x1="196.1" y1="223.3" x2="205.0" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-160" x1="196.1" y1="202.9" x2="205.0" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-161" x1="196.1" y1="181.8" x2="205.0" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-162" x1="196.1" y1="160.0" x2="205.0" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-163" x1="196.1" y1="137.6" x2="205.0" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-164" x1="196.1" y1="114.5" x2="205.0" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-165" x1="196.1" y1="90.7" x2="205.0" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-166" x1="196.1" y1="66.3" x2="205.0" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-167" x1="197.0" y1="42.5" x2="204.1" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-168" x1="198.4" y1="21.1" x2="202.7" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-169" x1="199.1" y1="-0.4" x2="202.0" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-170" x1="214.8" y1="299.6" x2="221.9" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-171" x1="213.9" y1="280.6" x2="222.8" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-172" x1="213.9" y1="262.1" x2="222.8" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-173" x1="213.9" y1="243.1" x2="222.8" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-174" x1="213.9" y1="223.3" x2="222.8" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-175" x1="213.9" y1="202.9" x2="222.8" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-176" x1="213.9" y1="181.8" x2="222.8" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-177" x1="213.9" y1="160.0" x2="222.8" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-178" x1="213.9" y1="137.6" x2="222.8" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-179" x1="213.9" y1="114.5" x2="222.8" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-180" x1="213.9" y1="90.7" x2="222.8" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-181" x1="213.9" y1="66.3" x2="222.8" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-182" x1="214.8" y1="42.5" x2="221.9" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-183" x1="216.2" y1="21.1" x2="220.5" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-184" x1="216.9" y1="-0.4" x2="219.8" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-185" x1="232.6" y1="299.6" x2="239.7" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-186" x1="231.7" y1="280.6" x2="240.5" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-187" x1="231.7" y1="262.1" x2="240.5" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-188" x1="231.7" y1="243.1" x2="240.5" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-189" x1="231.7" y1="223.3" x2="240.5" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-190" x1="231.7" y1="202.9" x2="240.5" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-191" x1="231.7" y1="181.8" x2="240.5" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-192" x1="231.7" y1="160.0" x2="240.5" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-193" x1="231.7" y1="137.6" x2="240.5" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-194" x1="231.7" y1="114.5" x2="240.5" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-195" x1="231.7" y1="90.7" x2="240.5" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-196" x1="231.7" y1="66.3" x2="240.5" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-197" x1="232.6" y1="42.5" x2="239.7" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-198" x1="233.9" y1="21.1" x2="238.3" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-199" x1="234.6" y1="-0.4" x2="237.6" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-200" x1="250.3" y1="299.6" x2="257.4" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-201" x1="249.5" y1="280.6" x2="258.3" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-202" x1="249.5" y1="262.1" x2="258.3" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-203" x1="249.5" y1="243.1" x2="258.3" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-204" x1="249.5" y1="223.3" x2="258.3" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-205" x1="249.5" y1="202.9" x2="258.3" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-206" x1="249.5" y1="181.8" x2="258.3" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-207" x1="249.5" y1="160.0" x2="258.3" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-208" x1="249.5" y1="137.6" x2="258.3" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-209" x1="249.5" y1="114.5" x2="258.3" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-210" x1="249.5" y1="90.7" x2="258.3" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-211" x1="249.5" y1="66.3" x2="258.3" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-212" x1="250.3" y1="42.5" x2="257.4" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-213" x1="251.7" y1="21.1" x2="256.1" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-214" x1="252.4" y1="-0.4" x2="255.4" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-215" x1="268.1" y1="299.6" x2="275.2" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-216" x1="267.2" y1="280.6" x2="276.1" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-217" x1="267.2" y1="262.1" x2="276.1" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-218" x1="267.2" y1="243.1" x2="276.1" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-219" x1="267.2" y1="223.3" x2="276.1" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-220" x1="267.2" y1="202.9" x2="276.1" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-221" x1="267.2" y1="181.8" x2="276.1" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-222" x1="267.2" y1="160.0" x2="276.1" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-223" x1="267.2" y1="137.6" x2="276.1" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-224" x1="267.2" y1="114.5" x2="276.1" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-225" x1="267.2" y1="90.7" x2="276.1" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-226" x1="267.2" y1="66.3" x2="276.1" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-227" x1="268.1" y1="42.5" x2="275.2" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-228" x1="269.5" y1="21.1" x2="273.8" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-229" x1="270.2" y1="-0.4" x2="273.1" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-230" x1="285.9" y1="299.6" x2="293.0" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-231" x1="285.0" y1="280.6" x2="293.9" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-232" x1="285.0" y1="262.1" x2="293.9" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-233" x1="285.0" y1="243.1" x2="293.9" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-234" x1="285.0" y1="223.3" x2="293.9" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-235" x1="285.0" y1="202.9" x2="293.9" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-236" x1="285.0" y1="181.8" x2="293.9" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-237" x1="285.0" y1="160.0" x2="293.9" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-238" x1="285.0" y1="137.6" x2="293.9" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-239" x1="285.0" y1="114.5" x2="293.9" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-240" x1="285.0" y1="90.7" x2="293.9" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-241" x1="285.0" y1="66.3" x2="293.9" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-242" x1="285.9" y1="42.5" x2="293.0" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-243" x1="287.3" y1="21.1" x2="291.6" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-244" x1="288.0" y1="-0.4" x2="290.9" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-245" x1="303.7" y1="299.6" x2="310.8" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-246" x1="302.8" y1="280.6" x2="311.7" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-247" x1="302.8" y1="262.1" x2="311.7" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-248" x1="302.8" y1="243.1" x2="311.7" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-249" x1="302.8" y1="223.3" x2="311.7" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-250" x1="302.8" y1="202.9" x2="311.7" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-251" x1="302.8" y1="181.8" x2="311.7" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-252" x1="302.8" y1="160.0" x2="311.7" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-253" x1="302.8" y1="137.6" x2="311.7" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-254" x1="302.8" y1="114.5" x2="311.7" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-255" x1="302.8" y1="90.7" x2="311.7" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-256" x1="302.8" y1="66.3" x2="311.7" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-257" x1="303.7" y1="42.5" x2="310.8" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-258" x1="305.1" y1="21.1" x2="309.4" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-259" x1="305.7" y1="-0.4" x2="308.7" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-260" x1="321.4" y1="299.6" x2="328.6" y2="310.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-261" x1="320.6" y1="280.6" x2="329.4" y2="286.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-262" x1="320.6" y1="262.1" x2="329.4" y2="262.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-263" x1="320.6" y1="243.1" x2="329.4" y2="238.4" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-264" x1="320.6" y1="223.3" x2="329.4" y2="215.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-265" x1="320.6" y1="202.9" x2="329.4" y2="192.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-266" x1="320.6" y1="181.8" x2="329.4" y2="171.1" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-267" x1="320.6" y1="160.0" x2="329.4" y2="150.0" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-268" x1="320.6" y1="137.6" x2="329.4" y2="129.6" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-269" x1="320.6" y1="114.5" x2="329.4" y2="109.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-270" x1="320.6" y1="90.7" x2="329.4" y2="90.7" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-271" x1="320.6" y1="66.3" x2="329.4" y2="72.3" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-272" x1="321.4" y1="42.5" x2="328.6" y2="53.2" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-273" x1="322.8" y1="21.1" x2="327.2" y2="31.8" stroke="blue" stroke-width="2" fill="none"/>
+    <line id="47-slope-__line-274" x1="323.5" y1="-0.4" x2="326.5" y2="10.4" stroke="blue" stroke-width="2" fill="none"/>
+  </g>
+  <g id="47-slope-__group-0">
+    <path id="47-slope-__path-0-k_0" stroke="orange" stroke-width="3" fill="none" d="M 40.6 262.1 L 43.4 262.1 L 46.3 262.1 L 49.2 262.1 L 52.0 262.1 L 54.9 262.1 L 57.8 262.1 L 60.7 262.1 L 63.5 262.1 L 66.4 262.1 L 69.3 262.1 L 72.2 262.1 L 75.0 262.1 L 77.9 262.1 L 80.8 262.1 L 83.7 262.1 L 86.5 262.1 L 89.4 262.1 L 92.3 262.1 L 95.1 262.1 L 98.0 262.1 L 100.9 262.1 L 103.8 262.1 L 106.6 262.1 L 109.5 262.1 L 112.4 262.1 L 115.3 262.1 L 118.1 262.1 L 121.0 262.1 L 123.9 262.1 L 126.8 262.1 L 129.6 262.1 L 132.5 262.1 L 135.4 262.1 L 138.2 262.1 L 141.1 262.1 L 144.0 262.1 L 146.9 262.1 L 149.7 262.1 L 152.6 262.1 L 155.5 262.1 L 158.4 262.1 L 161.2 262.1 L 164.1 262.1 L 167.0 262.1 L 169.8 262.1 L 172.7 262.1 L 175.6 262.1 L 178.5 262.1 L 181.3 262.1 L 184.2 262.1 L 187.1 262.1 L 190.0 262.1 L 192.8 262.1 L 195.7 262.1 L 198.6 262.1 L 201.5 262.1 L 204.3 262.1 L 207.2 262.1 L 210.1 262.1 L 212.9 262.1 L 215.8 262.1 L 218.7 262.1 L 221.6 262.1 L 224.4 262.1 L 227.3 262.1 L 230.2 262.1 L 233.1 262.1 L 235.9 262.1 L 238.8 262.1 L 241.7 262.1 L 244.6 262.1 L 247.4 262.1 L 250.3 262.1 L 253.2 262.1 L 256.0 262.1 L 258.9 262.1 L 261.8 262.1 L 264.7 262.1 L 267.5 262.1 L 270.4 262.1 L 273.3 262.1 L 276.2 262.1 L 279.0 262.1 L 281.9 262.1 L 284.8 262.1 L 287.6 262.1 L 290.5 262.1 L 293.4 262.1 L 296.3 262.1 L 299.1 262.1 L 302.0 262.1 L 304.9 262.1 L 307.8 262.1 L 310.6 262.1 L 313.5 262.1 L 316.4 262.1 L 319.3 262.1 L 322.1 262.1 L 325.0 262.1" clip-path="url(#47-slope-__clipPath-1)"/>
+    <path id="47-slope-__path-1-k_1" stroke="orange" stroke-width="3" fill="none" d="M 40.6 90.7 L 43.4 90.7 L 46.3 90.7 L 49.2 90.7 L 52.0 90.7 L 54.9 90.7 L 57.8 90.7 L 60.7 90.7 L 63.5 90.7 L 66.4 90.7 L 69.3 90.7 L 72.2 90.7 L 75.0 90.7 L 77.9 90.7 L 80.8 90.7 L 83.7 90.7 L 86.5 90.7 L 89.4 90.7 L 92.3 90.7 L 95.1 90.7 L 98.0 90.7 L 100.9 90.7 L 103.8 90.7 L 106.6 90.7 L 109.5 90.7 L 112.4 90.7 L 115.3 90.7 L 118.1 90.7 L 121.0 90.7 L 123.9 90.7 L 126.8 90.7 L 129.6 90.7 L 132.5 90.7 L 135.4 90.7 L 138.2 90.7 L 141.1 90.7 L 144.0 90.7 L 146.9 90.7 L 149.7 90.7 L 152.6 90.7 L 155.5 90.7 L 158.4 90.7 L 161.2 90.7 L 164.1 90.7 L 167.0 90.7 L 169.8 90.7 L 172.7 90.7 L 175.6 90.7 L 178.5 90.7 L 181.3 90.7 L 184.2 90.7 L 187.1 90.7 L 190.0 90.7 L 192.8 90.7 L 195.7 90.7 L 198.6 90.7 L 201.5 90.7 L 204.3 90.7 L 207.2 90.7 L 210.1 90.7 L 212.9 90.7 L 215.8 90.7 L 218.7 90.7 L 221.6 90.7 L 224.4 90.7 L 227.3 90.7 L 230.2 90.7 L 233.1 90.7 L 235.9 90.7 L 238.8 90.7 L 241.7 90.7 L 244.6 90.7 L 247.4 90.7 L 250.3 90.7 L 253.2 90.7 L 256.0 90.7 L 258.9 90.7 L 261.8 90.7 L 264.7 90.7 L 267.5 90.7 L 270.4 90.7 L 273.3 90.7 L 276.2 90.7 L 279.0 90.7 L 281.9 90.7 L 284.8 90.7 L 287.6 90.7 L 290.5 90.7 L 293.4 90.7 L 296.3 90.7 L 299.1 90.7 L 302.0 90.7 L 304.9 90.7 L 307.8 90.7 L 310.6 90.7 L 313.5 90.7 L 316.4 90.7 L 319.3 90.7 L 322.1 90.7 L 325.0 90.7" clip-path="url(#47-slope-__clipPath-1)"/>
+  </g>
+  <g id="47-slope-__group-1">
+    <path id="47-slope-__path-2-k_0" stroke="red" stroke-width="2" fill="none" d="M 40.6 219.3 L 43.4 216.6 L 46.3 213.9 L 49.2 211.0 L 52.0 208.1 L 54.9 205.0 L 57.8 201.9 L 60.7 198.7 L 63.5 195.4 L 66.4 192.1 L 69.3 188.8 L 72.2 185.3 L 75.0 181.9 L 77.9 178.5 L 80.8 175.0 L 83.7 171.6 L 86.5 168.1 L 89.4 164.7 L 92.3 161.3 L 95.1 158.0 L 98.0 154.7 L 100.9 151.5 L 103.8 148.4 L 106.6 145.3 L 109.5 142.4 L 112.4 139.5 L 115.3 136.7 L 118.1 134.0 L 121.0 131.5 L 123.9 129.0 L 126.8 126.7 L 129.6 124.4 L 132.5 122.3 L 135.4 120.2 L 138.2 118.3 L 141.1 116.5 L 144.0 114.8 L 146.9 113.1 L 149.7 111.6 L 152.6 110.2 L 155.5 108.8 L 158.4 107.6 L 161.2 106.4 L 164.1 105.3 L 167.0 104.2 L 169.8 103.2 L 172.7 102.3 L 175.6 101.5 L 178.5 100.7 L 181.3 99.9 L 184.2 99.2 L 187.1 98.6 L 190.0 98.0 L 192.8 97.4 L 195.7 96.9 L 198.6 96.5 L 201.5 96.0 L 204.3 95.6 L 207.2 95.3 L 210.1 94.9 L 212.9 94.6 L 215.8 94.3 L 218.7 94.1 L 221.6 93.8 L 224.4 93.6 L 227.3 93.3 L 230.2 93.1 L 233.1 92.9 L 235.9 92.8 L 238.8 92.6 L 241.7 92.5 L 244.6 92.3 L 247.4 92.2 L 250.3 92.1 L 253.2 92.0 L 256.0 91.9 L 258.9 91.8 L 261.8 91.7 L 264.7 91.7 L 267.5 91.6 L 270.4 91.5 L 273.3 91.5 L 276.2 91.4 L 279.0 91.3 L 281.9 91.3 L 284.8 91.2 L 287.6 91.2 L 290.5 91.2 L 293.4 91.1 L 296.3 91.1 L 299.1 91.1 L 302.0 91.0 L 304.9 91.0 L 307.8 91.0 L 310.6 91.0 L 313.5 91.0 L 316.4 90.9 L 319.3 90.9 L 322.1 90.9 L 325.0 90.9" clip-path="url(#47-slope-__clipPath-1)"/>
+    <path id="47-slope-__path-3-k_1" stroke="red" stroke-width="2" fill="none" d="M 40.6 26.4 L 43.4 33.1 L 46.3 38.9 L 49.2 44.0 L 52.0 48.6 L 54.9 52.6 L 57.8 56.2 L 60.7 59.4 L 63.5 62.2 L 66.4 64.7 L 69.3 66.9 L 72.2 68.9 L 75.0 70.8 L 77.9 72.5 L 80.8 74.0 L 83.7 75.4 L 86.5 76.7 L 89.4 77.9 L 92.3 79.0 L 95.1 79.9 L 98.0 80.8 L 100.9 81.6 L 103.8 82.3 L 106.6 83.0 L 109.5 83.6 L 112.4 84.2 L 115.3 84.7 L 118.1 85.2 L 121.0 85.7 L 123.9 86.1 L 126.8 86.4 L 129.6 86.8 L 132.5 87.1 L 135.4 87.4 L 138.2 87.6 L 141.1 87.9 L 144.0 88.1 L 146.9 88.3 L 149.7 88.5 L 152.6 88.6 L 155.5 88.8 L 158.4 88.9 L 161.2 89.1 L 164.1 89.2 L 167.0 89.3 L 169.8 89.5 L 172.7 89.6 L 175.6 89.6 L 178.5 89.7 L 181.3 89.8 L 184.2 89.9 L 187.1 89.9 L 190.0 90.0 L 192.8 90.0 L 195.7 90.1 L 198.6 90.1 L 201.5 90.2 L 204.3 90.2 L 207.2 90.2 L 210.1 90.3 L 212.9 90.3 L 215.8 90.3 L 218.7 90.4 L 221.6 90.4 L 224.4 90.4 L 227.3 90.5 L 230.2 90.5 L 233.1 90.5 L 235.9 90.5 L 238.8 90.5 L 241.7 90.6 L 244.6 90.6 L 247.4 90.6 L 250.3 90.6 L 253.2 90.6 L 256.0 90.6 L 258.9 90.6 L 261.8 90.6 L 264.7 90.6 L 267.5 90.6 L 270.4 90.6 L 273.3 90.6 L 276.2 90.6 L 279.0 90.6 L 281.9 90.6 L 284.8 90.6 L 287.6 90.6 L 290.5 90.7 L 293.4 90.7 L 296.3 90.7 L 299.1 90.7 L 302.0 90.7 L 304.9 90.7 L 307.8 90.7 L 310.6 90.7 L 313.5 90.7 L 316.4 90.7 L 319.3 90.7 L 322.1 90.7 L 325.0 90.7" clip-path="url(#47-slope-__clipPath-1)"/>
+  </g>
+</svg>

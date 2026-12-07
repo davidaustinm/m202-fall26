@@ -64,6 +64,42 @@ var ptx_lunr_docs = [
   "body": " Preparing for Exam 2  Our first exam is Wednesday, November 18 during our usual class meeting time. We will take some time on Monday, November 16 to review a bit, but it would be a good idea to start earlier.   Technology: You will be allowed to use a calculator but not Desmos or other resources.   Topics  The exam will focus on everything that we've done in the course after the first exam up until now. One of the best things to do is to work through the in-class activities and make sure that you feel comfortable with everything. Solutions to all of those activities are available on Blackboard, but you can also print new copies using the printer icon and work through them again.   Remember: The most important thing is for you to focus on concepts. It's also great to find an answer, but be sure that you understand all the steps that you've taken to get there and how they fit together. If you have this kind of understanding, you should be able to deal with situations that may be slightly new.  Here is a list of topics that we have studied.   For the final slice-compute-add topics, we considered   Some topics in finance such as computing the future- and present-value of an income stream. Rather than memorize a formula, you should understand what we did and why it works.    Some topics in probability such as   Probability density functions: what is a probability density function, what kind of information does it tell us, and how can we recognize a probability density function?    Cumulative distribution functions: what is a cumulative distribution function, how it related to a probability density function, and what are some of properties of a cumulative distribution function?    Some summary statistics, such as  mean  median  and how they are related to one another            Differential equations   How do differential equations arise? One thing that's important that some people have found challenging is to look at a situation and describe it using a differential equation.    What is an equilibrium solution and what does it mean to be stable or unstable?    How can we graphically understand autonomous equations by sketching a plot of versus ?    What is a slope field?    What does Euler's method do and how does it work?    How can we solve a separable differential equation? What is the role of ?          Time  Just a reminder: I realize that in-class exams can be stressful because of the time constraints. I take this seriously and will design the exam so that you can easily complete it in our class meeting (one hour, fifty minutes). Your job is to make sure you are prepared.   "
 },
 {
+  "id": "course-documents-9",
+  "level": "1",
+  "url": "course-documents-9.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Series solutions of ODEs",
+  "body": " Series solutions of ODEs    Find a power series solution for the initial value problem     We write so that Adding gives so each coefficient must be zero: All the odd coefficients are zero, and the even coefficients follow the pattern   Since , we have and       Find power series solutions of the following differential equation by finding the recurrence relation between the coefficients and writing the first four terms of two linearly independent solutions.     With , we have Adding the last three and setting each coefficient equal to zero gives In general, the recurrence relation is . Therefore, The first series may also be written as       Find the general solution to the differential equation     With , we have Adding and setting each coefficient equal to zero gives In general, the recurrence relation is . Therefore, the general solution is Notice that the first solution, , is a polynomial.    "
+},
+{
+  "id": "course-documents-9-2",
+  "level": "2",
+  "url": "course-documents-9.html#course-documents-9-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find a power series solution for the initial value problem     We write so that Adding gives so each coefficient must be zero: All the odd coefficients are zero, and the even coefficients follow the pattern   Since , we have and    "
+},
+{
+  "id": "course-documents-9-3",
+  "level": "2",
+  "url": "course-documents-9.html#course-documents-9-3",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find power series solutions of the following differential equation by finding the recurrence relation between the coefficients and writing the first four terms of two linearly independent solutions.     With , we have Adding the last three and setting each coefficient equal to zero gives In general, the recurrence relation is . Therefore, The first series may also be written as    "
+},
+{
+  "id": "course-documents-9-4",
+  "level": "2",
+  "url": "course-documents-9.html#course-documents-9-4",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Find the general solution to the differential equation     With , we have Adding and setting each coefficient equal to zero gives In general, the recurrence relation is . Therefore, the general solution is Notice that the first solution, , is a polynomial.   "
+},
+{
   "id": "activities-2",
   "level": "1",
   "url": "activities-2.html",

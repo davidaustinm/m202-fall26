@@ -2041,7 +2041,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Applications of Taylor series",
-  "body": " Applications of Taylor series    Let's start by finding the Taylor series for .     Remember the geometric series:   Now find the Taylor series for by substituting . (We have done this before.)      What do you find if you differentiate ? Use this fact to find the Taylor series for .       Here is one way that Taylor series are used in the sciences: If you consider an object of mass     An object of mass that is a distance above the surface of the earth experiences the gravitational force where is the radius of the earth.  Use the series you found above for to write as a series in terms of .  The constant term should make sense. Why?      Now approximate by the first two terms in the series. How high above the earth's surface do you need to go before the second term changes the approximation by more than 10%, assuming that kilometers.       An electric dipole consists of a charge at and a charge at . The electric field at the point is given by where is a positive constant.  Use the series we found for to find the first two nonzero terms expressing in terms of .      We can use Taylor series to evaluate limits that may be difficult otherwise.     Write out the first few terms of the Taylor series for and use it to write a series for .      Use this series to evaluate the limit       "
+  "body": " Applications of Taylor series    Let's start by finding the Taylor series for .     Remember the geometric series:   Now find the Taylor series for by substituting . (We have done this before.)           What do you find if you differentiate ? Use this fact to find the Taylor series for .    We have . Differentiating the series term by term and multiplying by gives        Here is one way that Taylor series are used in the sciences: If you consider an object of mass     An object of mass that is a distance above the surface of the earth experiences the gravitational force where is the radius of the earth.  Use the series you found above for to write as a series in terms of .  The constant term should make sense. Why?    Substituting , The constant term is the familiar force of gravity at the earth's surface, where .      Now approximate by the first two terms in the series. How high above the earth's surface do you need to go before the second term changes the approximation by more than 10%, assuming that kilometers.     . The second term changes the approximation by more than 10% when , or . With km, this is km, or about 200 miles.       An electric dipole consists of a charge at and a charge at . The electric field at the point is given by where is a positive constant.  Use the series we found for to find the first two nonzero terms expressing in terms of .     .      We can use Taylor series to evaluate limits that may be difficult otherwise.     Write out the first few terms of the Taylor series for and use it to write a series for .    Substituting into the series for ,       Use this series to evaluate the limit     Every term after the first goes to zero, so       "
 },
 {
   "id": "activities-47-2",
@@ -2050,7 +2050,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  Let's start by finding the Taylor series for .     Remember the geometric series:   Now find the Taylor series for by substituting . (We have done this before.)      What do you find if you differentiate ? Use this fact to find the Taylor series for .    "
+  "body": "  Let's start by finding the Taylor series for .     Remember the geometric series:   Now find the Taylor series for by substituting . (We have done this before.)           What do you find if you differentiate ? Use this fact to find the Taylor series for .    We have . Differentiating the series term by term and multiplying by gives     "
 },
 {
   "id": "activities-47-3",
@@ -2059,7 +2059,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  Here is one way that Taylor series are used in the sciences: If you consider an object of mass     An object of mass that is a distance above the surface of the earth experiences the gravitational force where is the radius of the earth.  Use the series you found above for to write as a series in terms of .  The constant term should make sense. Why?      Now approximate by the first two terms in the series. How high above the earth's surface do you need to go before the second term changes the approximation by more than 10%, assuming that kilometers.    "
+  "body": "  Here is one way that Taylor series are used in the sciences: If you consider an object of mass     An object of mass that is a distance above the surface of the earth experiences the gravitational force where is the radius of the earth.  Use the series you found above for to write as a series in terms of .  The constant term should make sense. Why?    Substituting , The constant term is the familiar force of gravity at the earth's surface, where .      Now approximate by the first two terms in the series. How high above the earth's surface do you need to go before the second term changes the approximation by more than 10%, assuming that kilometers.     . The second term changes the approximation by more than 10% when , or . With km, this is km, or about 200 miles.    "
 },
 {
   "id": "activities-47-4",
@@ -2068,7 +2068,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
-  "body": "  An electric dipole consists of a charge at and a charge at . The electric field at the point is given by where is a positive constant.  Use the series we found for to find the first two nonzero terms expressing in terms of .   "
+  "body": "  An electric dipole consists of a charge at and a charge at . The electric field at the point is given by where is a positive constant.  Use the series we found for to find the first two nonzero terms expressing in terms of .     .   "
 },
 {
   "id": "activities-47-5",
@@ -2077,7 +2077,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "",
-  "body": "  We can use Taylor series to evaluate limits that may be difficult otherwise.     Write out the first few terms of the Taylor series for and use it to write a series for .      Use this series to evaluate the limit     "
+  "body": "  We can use Taylor series to evaluate limits that may be difficult otherwise.     Write out the first few terms of the Taylor series for and use it to write a series for .    Substituting into the series for ,       Use this series to evaluate the limit     Every term after the first goes to zero, so     "
 },
 {
   "id": "activities-48",
@@ -2086,7 +2086,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Review",
-  "body": " Review    Shown below on the left is the graph of a function .          y=g(t)                 We will define a new function by      What is the value of ? Explain your response.      What is the value of ? Explain your response.      On what intervals is increasing and on which is it decreasing?      Determine any relative maxima and minima of .      Find the exact values of to complete the table below.              0  1  2  3  4  5  6  7                   Sketch a graph of on the right above.       The Fresnel integral function is defined by and is used in the study of optics.     What is ?       What is ? Is increasing or decreasing at ?      By looking at a graph of , find the first relative maximum to the right of . What is the value of at this relative maximum?      Find the first relative minimum to the right of . What is the value of at this relative minimum?      Find the second relative maximum to the right of and the value of at this relative maximum.      Use a Taylor series to estimate to an accuracy of .      "
+  "body": " Review    Shown below on the left is the graph of a function .          y=g(t)                 We will define a new function by      What is the value of ? Explain your response.    By the Fundamental Theorem of Calculus, so that .      What is the value of ? Explain your response.           On what intervals is increasing and on which is it decreasing?    Since , is increasing when and decreasing when either or .      Determine any relative maxima and minima of .    Aside from the endpoints, has a relative minimum at and a relative maximum at .      Find the exact values of to complete the table below.              0  1  2  3  4  5  6  7                             0  1  2  3  4  5  6  7     1  0  -1  0  1.5  2  1.5  1        Sketch a graph of on the right above.       f(x,y) = chi_oc(-4,1,x)*(-2*x) + chi_cc(1,3,x)*2*(x-2) + chi_cc(3,6,x)*(5-x)+chi_cc(6,7,x)*(x-7)              The Fresnel integral function is defined by and is used in the study of optics.     What is ?     since the interval of integration has no width.       What is ? Is increasing or decreasing at ?    By the Fundamental Theorem of Calculus, , so . Since this is positive, is increasing at .      By looking at a graph of , find the first relative maximum to the right of . What is the value of at this relative maximum?     changes from positive to negative when , so the first relative maximum is at . There, .      Find the first relative minimum to the right of . What is the value of at this relative minimum?     changes from negative to positive when , so the first relative minimum is at . There, .      Find the second relative maximum to the right of and the value of at this relative maximum.     again changes from positive to negative when , so the second relative maximum is at . There, .      Use a Taylor series to estimate to an accuracy of .    Starting with , we have and then . The last term is less thatn so we can approximate . Desmos says that the value of the integral is so our approximation is accurate to within as requested.      "
 },
 {
   "id": "activities-48-2",
@@ -2095,7 +2095,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  Shown below on the left is the graph of a function .          y=g(t)                 We will define a new function by      What is the value of ? Explain your response.      What is the value of ? Explain your response.      On what intervals is increasing and on which is it decreasing?      Determine any relative maxima and minima of .      Find the exact values of to complete the table below.              0  1  2  3  4  5  6  7                   Sketch a graph of on the right above.    "
+  "body": "  Shown below on the left is the graph of a function .          y=g(t)                 We will define a new function by      What is the value of ? Explain your response.    By the Fundamental Theorem of Calculus, so that .      What is the value of ? Explain your response.           On what intervals is increasing and on which is it decreasing?    Since , is increasing when and decreasing when either or .      Determine any relative maxima and minima of .    Aside from the endpoints, has a relative minimum at and a relative maximum at .      Find the exact values of to complete the table below.              0  1  2  3  4  5  6  7                             0  1  2  3  4  5  6  7     1  0  -1  0  1.5  2  1.5  1        Sketch a graph of on the right above.       f(x,y) = chi_oc(-4,1,x)*(-2*x) + chi_cc(1,3,x)*2*(x-2) + chi_cc(3,6,x)*(5-x)+chi_cc(6,7,x)*(x-7)           "
 },
 {
   "id": "activities-48-3",
@@ -2104,7 +2104,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  The Fresnel integral function is defined by and is used in the study of optics.     What is ?       What is ? Is increasing or decreasing at ?      By looking at a graph of , find the first relative maximum to the right of . What is the value of at this relative maximum?      Find the first relative minimum to the right of . What is the value of at this relative minimum?      Find the second relative maximum to the right of and the value of at this relative maximum.      Use a Taylor series to estimate to an accuracy of .     "
+  "body": "  The Fresnel integral function is defined by and is used in the study of optics.     What is ?     since the interval of integration has no width.       What is ? Is increasing or decreasing at ?    By the Fundamental Theorem of Calculus, , so . Since this is positive, is increasing at .      By looking at a graph of , find the first relative maximum to the right of . What is the value of at this relative maximum?     changes from positive to negative when , so the first relative maximum is at . There, .      Find the first relative minimum to the right of . What is the value of at this relative minimum?     changes from negative to positive when , so the first relative minimum is at . There, .      Find the second relative maximum to the right of and the value of at this relative maximum.     again changes from positive to negative when , so the second relative maximum is at . There, .      Use a Taylor series to estimate to an accuracy of .    Starting with , we have and then . The last term is less thatn so we can approximate . Desmos says that the value of the integral is so our approximation is accurate to within as requested.     "
 },
 {
   "id": "activities-49",

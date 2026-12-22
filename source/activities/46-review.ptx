@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Review</title>
+
+  <exercise>
+    <introduction>
+      <p>
+        Find the following antiderivatives:
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          <m>\int\frac{1}{(3x+4)^3}\,dx</m>
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          With <m>u=3x+4</m> and <m>du = 3\,dx</m>,
+          <md>
+            \int\frac{1}{(3x+4)^3}\,dx = \frac13\int u^{-3}\,du
+            = -\frac{1}{6(3x+4)^2} + C.
+          </md>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          <m>\int x\ln x\,dx</m>
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          We integrate by parts with
+          <md>
+            <mrow>
+              u=\ln x \amp dv = x\,dx
+            </mrow>
+            <mrow>
+              du=\frac1x~dx \amp v = \frac12x^2
+            </mrow>
+          </md>.
+          Therefore
+          <md>
+            \int x\ln x\,dx =
+            = \frac{x^2}{2}\ln x - \int \frac1x\frac{x^2}{2}\,dx
+            = \frac{x^2}{2}\ln x - \int \frac{x}{2}\,dx
+            = \frac{x^2}{2}\ln x - \frac{x^2}{4} + C.
+          </md>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          <m>\int \cos^7(2t)\sin(2t)\,dt</m>
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          With <m>u=\cos(2t)</m> and <m>du=-2\sin(2t)\,dt</m>,
+          <md>
+            \int \cos^7(2t)\sin(2t)\,dt = -\frac12\int u^7\,du
+            = -\frac{\cos^8(2t)}{16} + C.
+          </md>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          <m>\int \frac{3}{t^2+1}\,dt</m>
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          <m>\int \frac{3}{t^2+1}\,dt = 3\arctan(t) + C</m>.
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          <m>\int \frac{\ln x}{x}\,dx</m>
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          With <m>u=\ln x</m> and <m>du = \frac1x\,dx</m>,
+          <md>
+            \int \frac{\ln x}{x}\,dx = \int u\,du
+            = \frac{(\ln x)^2}{2} + C.
+          </md>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          <m>\int x^2 e^{2x}\,dx</m>
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          Integrating by parts twice,
+          <md>
+            <mrow>
+              \int x^2e^{2x}\,dx \amp= \frac{x^2}{2}e^{2x}
+              - \int xe^{2x}\,dx
+            </mrow>
+            <mrow>
+              \amp= \frac{x^2}{2}e^{2x} - \frac x2e^{2x}
+              + \int\frac12e^{2x}\,dx
+            </mrow>
+            <mrow>
+              \amp= \frac12x^2e^{2x} - \frac12 xe^{2x}
+              + \frac14e^{2x} + C
+            </mrow>
+          </md>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="0.5in">
+    <statement>
+      <p>
+        Consider the shaded region below bounded by the curves
+        <m>y = x - 1</m> and <m>x=y^2 - 1</m>.  Set up an
+        integral that gives the shaded area and then evaluate
+        it.
+      </p>
+      <image width="35%">
+        <xi:include href="prefigure/46-area.xml"/>
+      </image>
+    </statement>
+    <solution component="46">
+      <p>
+        It is easiest to slice horizontally.  The line is
+        <m>x = y+1</m>, and the curves intersect when
+        <m>y+1 = y^2-1</m>, or <m>(y-2)(y+1)=0</m>, which means that
+        <m>y=-1</m> and <m>y=2</m>.  The line is on the
+        right so the area is
+        <md>
+          \int_{-1}^2 \left[(y+1) - (y^2-1)\right]\,dy
+          = \left.\frac{y^2}{2} + 2y - \frac{y^3}{3}
+          \right|_{-1}^2
+          = \frac{10}{3} + \frac76 = \frac92.
+        </md>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        Suppose you have a beam that is 50 centimeters long
+        and whose density <m>x</m> centimeters from the left
+        end is <m>\rho(x) = \sin(\pi x/100)</m> grams per
+        centimeter.
+      </p>
+    </introduction>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Draw a long thin beam along with a representative
+          slice whose width is <m>dx</m>.  What is the mass of
+          this slice?
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          The mass of the slice is
+          <m>dm=\rho(x)\,dx = \sin(\pi x/100)\,dx</m> grams.
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Find the total mass of the beam.
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          <md>
+            M = \int~dm =\int_0^{50}\sin(\pi x/100)\,dx
+            = \left.-\frac{100}{\pi}\cos(\pi x/100)
+            \right|_0^{50}
+            = \frac{100}{\pi} \approx 31.83 \text{ grams}.
+          </md>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Find the center of mass of the beam.
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          Integrating by parts gives
+          <md>
+            <mrow>
+              \int_0^{50} x\sin(\pi x/100)\,dx \amp=
+              \left.-\frac{100}{\pi}x\cos(\pi x/100)
+              + \frac{100^2}{\pi^2}\sin(\pi x/100)
+              \right|_0^{50}
+            </mrow>
+            <mrow>
+              \amp= \frac{10000}{\pi^2}.
+            </mrow>
+          </md>
+          The center of mass is
+          <md>
+            \overline{x} = \frac{10000/\pi^2}{100/\pi}
+            = \frac{100}{\pi} \approx 31.83 \text{ cm}
+          </md>
+          from the left end.
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Where should you cut the beam so that the two pieces
+          have equal mass?
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          We need a cut at <m>c</m> where the mass to the left
+          is half the total:
+          <md>
+            \frac{100}{\pi}\left(1 - \cos(\pi c/100)\right)
+            = \frac{50}{\pi}.
+          </md>
+          This gives <m>\cos(\pi c/100) = 1/2</m>, so
+          <m>\pi c/100 = \pi/3</m> and
+          <m>c = 100/3 \approx 33.33</m> cm from the left end.
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        Suppose that you form a water tank by spinning the portion of
+        the graph <m>y=x^2</m> between <m>x=0</m> and <m>x=2</m> about
+        the <m>y</m>-axis where the units are measured in meters.
+      </p>
+    </introduction>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Sketch this situation and draw a representative
+          slice whose height is <m>dy</m>.  What is the volume
+          of this slice?
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          At height <m>y</m>, the slice is a disk whose radius
+          is <m>x=\sqrt{y}</m>.  Its volume is therefore
+          <m>dV=\pi(\sqrt y)^2\,dy = \pi y\,dy</m> cubic meters.
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          What is the mass of this slice (the
+          density of water is 1000 kg/m<m>^3</m>)?
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          The mass of the slice is <m>dm=1000\pi y\,dy</m>
+          kilograms.
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          If the water is filled to a depth of 3 meters, what is the
+          volume of water in the tank?
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          <md>
+            V = \int~dV = \int_0^3 \pi y\,dy = \frac{9\pi}{2}
+            \approx 14.14 \text{ cubic meters}.
+          </md>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          How much work is required to raise this slice of
+          water to the top of the tank?
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          The top of the tank is at <m>y=4</m> so a slice at
+          height <m>y</m> is lifted <m>4-y</m> meters.  This means
+          that the work is
+          <md>
+            dW = dm~g(4-y) = 9800\pi y(4-y)~dy
+          </md>.
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          How much work is required to pump the water out to
+          the top of the tank?
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          <md>
+            W = \int ~dW = \int_0^3 9800\pi y(4-y)\,dy
+            = 9800\pi\left.\left(2y^2 - \frac{y^3}{3}\right)
+            \right|_0^3
+            = 88200\pi \approx 277{,}088 \text{ J}.
+          </md>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Find the center of mass of the water.
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          The total mass is
+          <m>M = \int~dm = 1000\cdot\frac{9\pi}{2} = 4500\pi</m> kg.
+          We also need to evaluate
+          <md>
+            \int~y~dy = \int_0^3 y\cdot1000\pi y\,dy = 9000\pi,
+          </md>
+          so the center of mass is at height
+          <md>
+            \overline{y} = \frac{9000\pi}{4500\pi} = 2
+            \text{ meters}.
+          </md>
+        </p>
+      </solution>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Assume that all the mass of the water is concentrated at the
+          center of mass.  Find the amount of work required to raise
+          all the mass from the center of mass to the top of the tank.
+          Verify that this is the same as the amount of work required
+          to pump all the water to the top of the tank.
+        </p>
+      </statement>
+      <solution component="46">
+        <p>
+          Raising a mass of <m>4500\pi</m> kg from
+          <m>\overline y = 2</m> to the top at <m>y=4</m>
+          requires
+          <md>
+            9.8\cdot4500\pi\cdot2 = 88200\pi
+            \approx 277{,}088 \text{ J}
+          </md>,
+          which agrees with the work found by integrating.
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+</worksheet>

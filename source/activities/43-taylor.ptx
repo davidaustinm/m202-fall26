@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Taylor series</title>
+
+  <exercise>
+    <introduction>
+      <p>
+        Let's start with the geometric series
+        <md>
+          \frac1{1-x} = 1+x+x^2+x^3+\ldots+x^n+\ldots
+        </md>.
+      </p>
+    </introduction>
+    <task workspace="1.25in">
+      <statement>
+        <p>
+          Find the Taylor series for <m>\frac{1}{1+u^2}</m>
+          by making the substitution <m>x=-u^2</m>.  Be sure
+          to write an expression for the general term.
+        </p>
+      </statement>
+      <solution component="43">
+        <p>
+          Substituting <m>x=-u^2</m> gives
+          <md>
+            \frac{1}{1+u^2} = 1 - u^2 + u^4 - u^6 + \ldots
+            + (-1)^nu^{2n} + \ldots
+          </md>.
+        </p>
+      </solution>
+    </task>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          Use this to find the Taylor series, including an
+          expression for the general term, for
+          <md>
+            \arctan(x) = \int_0^x \frac1{1+u^2}\,du
+          </md>.
+        </p>
+      </statement>
+      <solution component="43">
+        <p>
+          Integrating term by term shows us that
+          <md>
+            \arctan(x) = x - \frac{x^3}{3} + \frac{x^5}{5}
+            - \frac{x^7}{7} + \ldots
+            + \frac{(-1)^nx^{2n+1}}{2n+1} + \ldots.
+          </md>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1.5in">
+      <statement>
+        <p>
+          Write the series for <m>\arctan(1)</m>.  How many
+          terms would you need to estimate this with an error
+          less than 0.001?
+        </p>
+      </statement>
+      <solution component="43">
+        <p>
+          <md>
+            \arctan(1) = 1 - \frac13 + \frac15 - \frac17
+            + \ldots + \frac{(-1)^n}{2n+1} + \ldots
+          </md>
+          This is an alternating series, so the error is less
+          than the first term omitted.  We need
+          <m>\frac{1}{2n+1} \lt 0.001</m> for that term, so
+          <m>2n+1 \gt 1000</m>.  We need the terms with
+          <m>n=0,1,\ldots,499</m>, which is 500 terms.  The
+          first omitted term is then <m>\frac{1}{1001}</m>.
+        </p>
+      </solution>
+    </task>
+    <task workspace="2in">
+      <statement>
+        <p>
+          Write the series for <m>\arctan(0.5)</m>.  How many
+          terms would you need to estimate this with an error
+          less than 0.001?  Go ahead and evaluate your sum and
+          verify that its error, the amount that it differs
+          from <m>\arctan(0.5)</m> is less than 0.001.
+        </p>
+      </statement>
+      <solution component="43">
+        <p>
+          <md>
+            \arctan(0.5) = 0.5 - \frac{0.5^3}{3}
+            + \frac{0.5^5}{5} - \frac{0.5^7}{7}
+            + \frac{0.5^9}{9} - \ldots
+          </md>
+          The terms are approximately <m>0.5</m>,
+          <m>0.04167</m>, <m>0.00625</m>, <m>0.00112</m>, and
+          <m>0.00022</m>.  Since the series alternates, using
+          the first four terms gives an error less than
+          <m>0.00022 \lt 0.001</m>.  The estimate is
+          <md>
+            0.5 - 0.041667 + 0.00625 - 0.001116
+            \approx 0.463467.
+          </md>
+          Since <m>\arctan(0.5)\approx 0.463648</m>, the error
+          is about <m>0.00018</m>, which is less than
+          <m>0.001</m>.
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="2in">
+    <statement>
+      <p>
+        We previously found the Taylor series
+        <md>
+          \cos(x)=1-\frac12x^2 + \frac1{4!}x^4 + \ldots +
+          (-1)^n\frac1{(2n)!} x^{2n} + \ldots
+        </md>.
+      </p>
+      <p>
+        Use the Taylor series for <m>\cos(x)</m> to estimate
+        <m>\cos(0.5)</m> with an error less than 0.0001.
+        Explain how you know the error satisfies this
+        condition.
+      </p>
+    </statement>
+    <solution component="43">
+      <p>
+        <md>
+          \cos(0.5) = 1 - \frac{0.5^2}{2!} + \frac{0.5^4}{4!}
+          - \frac{0.5^6}{6!} + \ldots
+        </md>.
+        The terms are <m>1</m>, <m>0.125</m>,
+        <m>0.0026042</m>, and <m>0.0000217</m>.  The series
+        alternates, so using the first three terms gives an
+        error less than <m>0.0000217 \lt 0.0001</m>.  Our
+        estimate is
+        <md>
+          \cos(0.5) \approx 1 - 0.125 + 0.0026042
+          = 0.8776042.
+        </md>
+        In fact, <m>\cos(0.5) \approx 0.8775826</m>.
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise workspace="2in">
+    <statement>
+      <p>
+        We will use the same idea to evaluate the integral
+        <m>\int_0^1 x\sin(x^3)\,dx</m>.
+      </p>
+      <p>
+        Start with the series
+        representation of <m>\sin(u)</m> to obtain the series
+        representation of <m>\sin(x^3)</m>, then multiply by
+        <m>x</m> and integrate.  Find the general term,
+        determine how many terms you would need to estimate
+        the integral with an error less than <m>0.0001</m>,
+        then form the estimate.
+      </p>
+    </statement>
+    <solution component="43">
+      <p>
+        Since
+        <md>
+          \sin(u) = u - \frac{1}{3!}u^3 + \frac1{5!}u^5 + \ldots
+          \frac{(-1)^n}{(2n+1)!}u^{2n+1} + \ldots
+        </md>,
+        we have
+        <md>
+          <mrow>
+            \sin(x^3) \amp= x^3 - \frac{1}{3!}x^9 + \frac1{5!}x^{15} +
+            \ldots + 
+            \frac{(-1)^nx^{6n+3}}{(2n+1)!} + \ldots
+          </mrow>
+          <mrow>
+            x\sin(x^3) \amp = 
+            x^4 - \frac1{3!}x^{10} + \frac1{5!}x^{16}
+            +\ldots
+            \frac{(-1)^nx^{6n+4}}{(2n+1)!} + \ldots
+          </mrow>
+          <mrow>
+            \int_0^1 x\sin(x^3)\,dx \amp=
+            \left(\frac{x^5}{5} - \frac1{11\cdots3!}x^{11} -
+            \frac{1}{17\cdot5!}x^{17} + \ldots
+            \frac{(-1)^n}{(6n+5)(2n+1)!}x^{6n+5} + \ldots\right)|_0^1
+          </mrow>
+          <mrow>
+            \amp= \frac15 - \frac{1}{11\cdot3!}
+            + \frac{1}{17\cdot5!}
+            - \frac{1}{23\cdot7!} + \ldots
+          </mrow>
+        </md>
+        The terms are approximately <m>0.2</m>,
+        <m>0.0151515</m>, <m>0.0004902</m>, and
+        <m>0.0000086</m>.  The series alternates, so the first
+        three terms give an error less than
+        <m>0.0000086 \lt 0.0001</m>.  The estimate is
+        <md>
+          \int_0^1 x\sin(x^3)\,dx \approx
+          0.2 - 0.0151515 + 0.0004902 \approx 0.18534.
+        </md>
+      </p>
+    </solution>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        Remember that
+        <md>
+          n! = 1\cdot 2 \cdot 3 \cdot \ldots \cdot (n-1)\cdot n
+        </md>.
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Using the definition of the factorial, explain why
+          <m>\frac{5}{5!} = \frac{1}{4!}</m> and why
+          <m>\frac{10}{10!} = \frac{1}{9!}</m>.
+        </p>
+      </statement>
+      <solution component="43">
+        <p>
+          Since <m>5! = 5\cdot4\cdot3\cdot2\cdot1 = 5\cdot4!</m>,
+          we have <m>\frac{5}{5!} = \frac{5}{5\cdot4!} =
+          \frac{1}{4!}</m>.  In the same way,
+          <m>10! = 10\cdot9!</m> so
+          <m>\frac{10}{10!} = \frac{1}{9!}</m>.
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          We have seen the Taylor series
+          <md>
+            e^x = 1+x+\frac1{2!}x^2+\frac1{3!}x^3
+            + \frac1{4!}x^4 + \ldots
+            + \frac{1}{n!}x^n + \ldots.
+          </md>
+          Differentiate the Taylor series of <m>e^x</m> and
+          explain why <m>\frac{d}{dx}e^x = e^x</m>.
+        </p>
+      </statement>
+      <solution component="43">
+        <p>
+          Differentiating term by term, the general term
+          becomes
+          <md>
+            <mrow>
+              \frac{d}{dx}e^x \amp = 1 + \frac2{2!}x + \frac3{3!}x^2 +
+              \ldots + \frac{n}{n!} x^{n-1} + \ldots
+            </mrow>
+            <mrow>
+              \amp = 1 + x + \frac{1}{2!}x^2 + \frac{1}{3!}x^3 +
+              \ldots 
+            </mrow>
+          </md>,
+          which is the Taylor series for <m>e^x</m> again.
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+</worksheet>

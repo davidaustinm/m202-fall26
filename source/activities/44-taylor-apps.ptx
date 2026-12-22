@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Applications of Taylor series</title>
+
+  <exercise>
+    <introduction>
+      <p>
+        Let's start by finding the Taylor series for
+        <m>1/(1+x)^2</m>.
+      </p>
+    </introduction>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Remember the geometric series:
+          <md>
+            \frac{1}{1-u} = 1 + u + u^2 + \ldots + u^n
+            + \ldots.
+          </md>
+        </p>
+        <p>
+          Now find the Taylor series for <m>1/(1+x)</m> by
+          substituting <m>u = -x</m>.  (We have done this before.)
+        </p>
+      </statement>
+      <solution component="44">
+        <p>
+          <md>
+            \frac{1}{1+x} = 1 - x + x^2 - x^3 + \ldots
+            + (-1)^nx^n + \ldots
+          </md>
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          What do you find if you differentiate
+          <m>1/(1+x)</m>?  Use this fact to find the Taylor
+          series for <m>1/(1+x)^2</m>.
+        </p>
+      </statement>
+      <solution component="44">
+        <p>
+          We have <m>\frac{d}{dx}\frac{1}{1+x} =
+          -\frac{1}{(1+x)^2}</m>.  Differentiating the series
+          term by term and multiplying by <m>-1</m> gives
+          <md>
+            \frac{1}{(1+x)^2} = 1 - 2x + 3x^2 - 4x^3 + \ldots
+            + (-1)^n(n+1)x^n + \ldots
+          </md>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        Here is one way that Taylor series are used in the
+        sciences: If you consider an object of mass
+      </p>
+    </introduction>
+    <task workspace="1in">
+      <statement>
+        <p>
+          An object of mass
+          <m>m</m> that is a distance <m>h</m> above the
+          surface of the earth experiences the gravitational force
+          <md>
+            F = \frac{mgR^2}{(R+h)^2}
+            = mg\frac{1}{(1+\frac hR)^2}
+          </md>
+          where <m>R</m> is the radius of the earth.
+        </p>
+        <p>
+          Use the series you found above for
+          <m>1/(1+x)^2</m> to write <m>F</m> as a series in
+          terms of <m>h/R</m>.
+        </p>
+        <p>
+          The constant term should make sense.  Why?
+        </p>
+      </statement>
+      <solution component="44">
+        <p>
+          Substituting <m>x = h/R</m>,
+          <md>
+            F = mg\left(1 - 2\frac hR + 3\left(\frac hR\right)^2
+            - 4\left(\frac hR\right)^3 + \ldots\right).
+          </md>
+          The constant term <m>mg</m> is the familiar force
+          of gravity at the earth's surface, where
+          <m>h=0</m>.
+        </p>
+      </solution>
+    </task>
+    <task workspace="1in">
+      <statement>
+        <p>
+          Now approximate <m>F</m> by the first two terms in
+          the series.  How high above the earth's surface do
+          you need to go before the second term changes the
+          approximation <m>F \approx mg</m> by more than 10%, assuming
+          that <m>R\approx 6400</m> kilometers.
+        </p>
+      </statement>
+      <solution component="44">
+        <p>
+          <m>F \approx mg\left(1 - 2\frac hR\right)</m>.  The
+          second term changes the approximation by more than
+          10% when <m>2\frac hR \gt 0.1</m>, or
+          <m>h \gt 0.05R</m>.  With <m>R \approx 6400</m> km,
+          this is
+          <m>h \gt 320</m> km, or about 200 miles.
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <exercise workspace="2in">
+    <statement>
+      <p>
+        An electric dipole consists of a charge <m>Q</m> at <m>x=1</m>
+        and a charge <m>-Q</m> at <m>x=-1</m>.  The electric field at
+        the point <m>x=R</m> is given by
+        <md>
+          <mrow>
+            E\amp=\frac{kQ}{(R-1)^2} - \frac{kQ}{(R+1)^2}
+          </mrow>
+          <mrow>
+            E\amp = \frac{kQ}{R^2}\left(\frac1{(1-\frac1R)^2} -
+            \frac{1}{(1+\frac 1R)^2}\right)
+          </mrow>
+        </md>
+        where <m>k</m> is a positive constant.
+      </p>
+
+      <p>
+        Use the series we found for <m>\frac1{(1+x)^2}</m> to find the
+        first two nonzero terms expressing <m>E</m> in terms of
+        <m>\frac1R</m>.
+      </p>
+    </statement>
+
+    <solution component="44">
+      <p>
+        <md>
+          <mrow>
+            E \amp = \frac{kQ}{R^2}\left(1+\frac2R + \frac{3}{R^2} +
+            \frac{4}{R^3} +\ldots - 1 + \frac2R - \frac3{R^2} +
+            \frac{4}{R^3} + \ldots\right)
+          </mrow>
+          <mrow>
+            \amp = \frac{kQ}{R^2}\left(\frac4R + \frac8{R^3} +\ldots\right)
+          </mrow>
+          <mrow>
+            \amp = \frac{4kQ}{R^3} + \frac{8kQ}{R^5} + \ldots
+          </mrow>
+        </md>.
+      </p>
+    </solution>
+  </exercise>
+  <exercise>
+    <introduction>
+      <p>
+        We can use Taylor series to evaluate limits that may be
+        difficult otherwise.
+      </p>
+    </introduction>
+    <task workspace="2in">
+      <statement>
+        <p>
+          Write out the first few terms of the Taylor series
+          for <m>\sin(2t)</m> and use it to write a series for
+          <m>\frac{\sin(2t)}{t}</m>.
+        </p>
+      </statement>
+      <solution component="44">
+        <p>
+          Substituting <m>2t</m> into the series for
+          <m>\sin(x)</m>,
+          <md>
+            <mrow>
+              \sin(2t) \amp= 2t - \frac{(2t)^3}{3!}
+              + \frac{(2t)^5}{5!} - \ldots
+              = 2t - \frac43t^3 + \frac{4}{15}t^5 - \ldots
+            </mrow>
+            <mrow>
+              \frac{\sin(2t)}{t} \amp= 2 - \frac43t^2
+              + \frac{4}{15}t^4 - \ldots
+            </mrow>
+          </md>
+        </p>
+      </solution>
+    </task>
+    <task workspace="2in">
+      <statement>
+        <p>
+          Use this series to evaluate the limit
+          <md>
+            \lim_{t\to0} \frac{\sin(2t)}t.
+          </md>
+        </p>
+      </statement>
+      <solution component="44">
+        <p>
+          Every term after the first goes to zero, so
+          <md>
+            \lim_{t\to0} \frac{\sin(2t)}t =
+            \lim_{t\to0}\left(2 - \frac43t^2
+            + \frac{4}{15}t^4 - \ldots\right) = 2.
+          </md>
+        </p>
+      </solution>
+    </task>
+  </exercise>
+
+  <!--
+  <exercise workspace="2in">
+    <statement>
+      <p>
+        In the same way, evaluate the limit:
+        <md>
+          \lim_{x\to0} \frac{e^x - 1 - x}{\cos(2x) - 1}
+        </md>
+      </p>
+    </statement>
+    <solution component="44">
+      <p>
+        We have
+        <md>
+          <mrow>
+            e^x - 1 - x \amp= \frac{x^2}{2} + \frac{x^3}{6}
+            + \ldots
+          </mrow>
+          <mrow>
+            \cos(2x) - 1 \amp= -\frac{(2x)^2}{2!}
+            + \frac{(2x)^4}{4!} - \ldots
+            = -2x^2 + \frac23x^4 - \ldots
+          </mrow>
+        </md>
+        Dividing the numerator and denominator by
+        <m>x^2</m>,
+        <md>
+          \lim_{x\to0} \frac{e^x - 1 - x}{\cos(2x) - 1} =
+          \lim_{x\to0} \frac{\frac12 + \frac x6 + \ldots}
+          {-2 + \frac23x^2 - \ldots} = -\frac14.
+        </md>
+      </p>
+    </solution>
+  </exercise>
+  -->
+</worksheet>

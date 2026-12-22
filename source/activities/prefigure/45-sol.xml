@@ -1,0 +1,10 @@
+<prefigure xmlns="https://prefigure.org"
+           label="45-sol">
+  <diagram dimensions="(250,250)" margins="5">
+    <definition>f(x,y) = chi_oc(-4,1,x)*(-2*x) + chi_cc(1,3,x)*2*(x-2) + chi_cc(3,6,x)*(5-x)+chi_cc(6,7,x)*(x-7)</definition>
+    <coordinates bbox="(-1,-4,7,4)">
+      <grid-axes xlabel="x"/>
+      <plot-de-solution function="f" t0="0" y0="1" t1="7" stroke="blue"/>
+    </coordinates>
+  </diagram>
+</prefigure>

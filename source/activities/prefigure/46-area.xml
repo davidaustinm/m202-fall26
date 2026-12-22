@@ -1,0 +1,17 @@
+<prefigure xmlns="https://prefigure.org"
+           label="46-area">
+  <diagram dimensions="(250,250)" margins="5">
+    <definition>f(y)=y^2-1</definition>
+    <definition>g(y)=y+1</definition>
+    <coordinates bbox="(-2,-2,4,3)">
+      <grid-axes/>
+      <transform>
+        <change-basis basis="((0,1),(1,0))"/>
+        <area-between-curves functions="(f,g)" domain="(-1,2)"
+                             fill="lightgray" stroke="black"/>
+        <graph function="f" domain="(-1.7,2.2)"/>
+        <graph function="g" domain="(-2,2.8)"/>
+      </transform>
+    </coordinates>
+  </diagram>
+</prefigure>

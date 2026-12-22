@@ -20,6 +20,7 @@
     \newcommand{\ybar}{\overline{y}}
     \newcommand{\vtab}{\vphantom{\Huge M}}
     \newcommand{\htab}{\hphantom{\Huge MM}}
+    \newcommand{\hmtab}{\hphantom{\Huge M}}
   </macros>
 
   <!-- If you put any latex-image elements you can include preambles -->

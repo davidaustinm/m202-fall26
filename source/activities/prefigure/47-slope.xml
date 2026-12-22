@@ -1,0 +1,19 @@
+<prefigure xmlns="https://prefigure.org"
+           label="47-slope">
+  <diagram dimensions="(320,300)" margins="5">
+    <definition>f(t,y)=4*y-y^2</definition>
+    <coordinates bbox="(-0.25,-1,2,6)">
+      <grid-axes spacings="((0,0.5,2),(-1,1,6))" xlabel="t" ylabel="y"/>
+      <slope-field function="f" stroke="blue"
+                   spacings="((0,0.125,2),(-1,0.5,6))"/>
+      <repeat parameter="k in [0,4]">
+        <plot-de-solution function="f" t0="0" t1="2" y0="k"
+                          stroke="orange" thickness="3"/>
+      </repeat>
+      <repeat parameter="k in [1,5.5]">
+        <plot-de-solution function="f" t0="0" t1="2" y0="k"
+                          stroke="red"/>
+      </repeat>
+    </coordinates>
+  </diagram>
+</prefigure>

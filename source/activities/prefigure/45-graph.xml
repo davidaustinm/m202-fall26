@@ -1,0 +1,13 @@
+<prefigure xmlns="https://prefigure.org"
+           label="45-graph">
+  <diagram dimensions="(250,250)" margins="5">
+    <coordinates bbox="(-1,-4,7,4)">
+      <grid-axes xlabel="t"/>
+      <polygon points="((0,0),(1,-2),(3,2),(6,-1),(7,0))" stroke="blue"/>
+      <label anchor="(3,2)" offset="(-3,3)"
+             alignment="nw" clear-background="yes">
+        <m>y=g(t)</m>
+      </label>
+    </coordinates>
+  </diagram>
+</prefigure>

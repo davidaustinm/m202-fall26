@@ -103,6 +103,11 @@
       <xi:include href="./activities/40-series.ptx"/>
       <xi:include href="./activities/41-taylor.ptx"/>
       <xi:include href="./activities/42-taylor.ptx"/>
+      <xi:include href="./activities/43-taylor.ptx"/>
+      <xi:include href="./activities/44-taylor-apps.ptx"/>
+      <xi:include href="./activities/45-review.ptx"/>
+      <xi:include href="./activities/46-review.ptx"/>
+      <xi:include href="./activities/47-review.ptx"/>
     </chapter>
 
   </book>

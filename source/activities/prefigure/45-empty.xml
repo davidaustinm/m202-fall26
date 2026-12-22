@@ -1,0 +1,8 @@
+<prefigure xmlns="https://prefigure.org"
+           label="45-empty">
+  <diagram dimensions="(250,250)" margins="5">
+    <coordinates bbox="(-1,-4,7,4)">
+      <grid-axes xlabel="x"/>
+    </coordinates>
+  </diagram>
+</prefigure>
